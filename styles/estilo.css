@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.topo {
+  background-color: #7c1813;
+  padding: 15px 40px;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icone-martelo {
+  width: 120px;
+}
+
+.nome-site {
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  line-height: 1.1;
+}
+
+
+.fundo-principal {
+  flex: 1;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), 
+   url('../img/img-2.png');
+  background-position: center;  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Caixa branca do formulário */
+.caixa-login {
+  background-color: white;
+  width: 380px;
+  padding: 35px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.caixa-login h1 {
+  font-size: 24px;
+  font-weight: normal;
+  margin-bottom: 5px;
+}
+
+.subtitulo {
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.campo {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.campo label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.campo input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #888888;
+  border-radius: 5px;
+}
+
+.opcoes {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.link-azul {
+  color: #2c7be5;
+  text-decoration: none;
+}
+
+.link-azul:hover {
+  text-decoration: underline;
+}
+
+.botao-entrar {
+  width: 100%;
+  background-color: #7c1813;
+  color: white;
+  border: none;
+  padding: 11px;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.botao-entrar:hover {
+  background-color: #5c110d;
+}
+
+.texto-cadastro {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #444444;
+}
+
+.rodape {
+  background-color: #7c1813;
+  color: white;
+  padding: 30px 50px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.coluna {
+  width: 300px;
+}
+
+.coluna h4 {
+  margin-bottom: 10px;
+}
+
+.coluna p, .coluna a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
