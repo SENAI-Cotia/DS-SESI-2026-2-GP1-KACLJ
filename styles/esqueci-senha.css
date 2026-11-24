@@ -26,8 +26,7 @@ body {
 
 .icone-martelo {
   width: 120px;
-  filter: invert(1);
-
+ 
 }
 
 .nome-site {
@@ -138,3 +137,4 @@ body {
 .link-azul:hover {
   text-decoration: underline;
 }
+
