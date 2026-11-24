@@ -1,0 +1,140 @@
+/* Tira as bordas brancas padrão da tela */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+.topo {
+  background-color: #7c1813;
+  padding: 15px 40px;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icone-martelo {
+  width: 120px;
+  filter: invert(1);
+
+}
+
+.nome-site {
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  line-height: 1.1;
+}
+
+/* Fundo principal corrigido */
+.fundo-principal {
+  flex: 1;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), 
+                    url('../img/img-2.png');
+  background-size: cover;      
+  background-position: center; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+
+.caixa-recuperar {
+  background-color: white;
+  width: 380px;
+  padding: 40px 35px;
+  border-radius: 15px;
+  text-align: left;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+
+.circulo-chave {
+  width: 48px;
+  height: 48px;
+  border: 1.5px solid #333333;
+  border-radius: 50%;
+  display: flex;             
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px auto;
+}
+
+.circulo-chave img {
+  width: 22px;
+}
+
+.titulo-recuperar {
+  font-size: 22px;
+  font-weight: bold;
+  color: #111111;
+  margin-bottom: 8px;
+}
+
+.texto-instrucao {
+  font-size: 11px;
+  color: #888888;
+  line-height: 1.4;
+  margin-bottom: 28px;
+}
+
+.campo {
+  margin-bottom: 15px;
+}
+
+.campo label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 6px;
+  color: #222222;
+}
+
+.campo input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #888888;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.botao-recuperar {
+  width: 100%;
+  background-color: #7c1813;
+  color: white;
+  border: none;
+  padding: 11px;
+  border-radius: 5px;
+  font-size: 13px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.botao-recuperar:hover {
+  background-color: #7c1813;
+}
+
+.voltar-login {
+  margin-top: 25px;
+  font-size: 12px;
+}
+
+.link-azul {
+  color: #1c7dde;
+  text-decoration: none;
+}
+
+.link-azul:hover {
+  text-decoration: underline;
+}
