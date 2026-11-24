@@ -1,11 +1,90 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=gi, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja de Jaquetas - Lances</title>
+    <link rel="stylesheet" href="../styles/global.css">
 </head>
 <body>
-    
+
+    <header class="top-bar">
+        <!-- Lado Esquerdo: Casa -->
+        <a href="index.html" class="icon-btn" aria-label="Início">
+            <img src="../img/casa.png" alt="Início" class="icone-barra">
+        </a>
+
+        <!-- Lado Direito: Perfil -->
+        <a href="perfil.html" class="icon-btn" aria-label="Ir para o perfil">
+            <img src="../img/perfil.png" alt="Foto de perfil" class="icone-barra icone-perfil">
+        </a>
+    </header>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="#">CAMISETAS</a></li>
+            <li><a href="#">CALÇAS</a></li>
+            <li><a href="#">VESTIDOS</a></li>
+            <li><a href="#" class="active">JAQUETAS</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-image-container">
+            <div class="blob-bg"></div>
+            <!-- TROQUE A IMAGEM PRINCIPAL AQUI -->
+            <img src="../img/Jaquetas-principal.png" alt="Jaquetas nos cabides" class="hero-img">
+        </div>
+        
+        <div class="hero-text">
+            <h1>ENCONTRE SUA <span class="highlight">JAQUETA</span><br>DOS SEUS SONHOS.</h1>
+        </div>
+    </section>
+
+    <div class="section-divider">
+        <span class="line"></span>
+        <h2>LANCES EM DESTAQUE</h2>
+        <span class="line"></span>
+    </div>
+
+    <main class="products-grid">
+        <article class="product-card">
+            <div class="card-image-box">
+                <img src="../img/jaqueta-adidas.png" alt="Jaqueta adidas">
+            </div>
+            <!-- TROQUE O NOME E VALOR AQUI -->
+            <h3 class="product-title">Jaqueta adidas X Bape Allover 'Print Blue</h3>
+            <p class="product-price">R$ 1.379,90</p>
+            <button class="bid-btn">Dar lance</button>
+        </article>
+
+        <article class="product-card">
+            <div class="card-image-box">
+                <img src="../img/jaqueta.puffer.png" alt="Jaqueta Puffer">
+            </div>
+            <h3 class="product-title">Jaqueta Puffer Armani</h3>
+            <p class="product-price">R$ 699,90</p>
+            <button class="bid-btn">Dar lance</button>
+        </article>
+
+        <article class="product-card">
+            <div class="card-image-box">
+                <img src="../img/jaqueta-couro.png" alt="Jaqueta Couro PU Zara">
+            </div>
+            <h3 class="product-title">Jaqueta Couro PU Zara</h3>
+            <p class="product-price">R$ 289,90</p>
+            <button class="bid-btn">Dar lance</button>
+        </article>
+
+        <article class="product-card">
+            <div class="card-image-box">
+                <img src="../img/jaqueta-north.png" alt="Jaqueta Masculina The North Face">
+            </div>
+            <h3 class="product-title">Jaqueta Masculina The North Face</h3>
+            <p class="product-price">R$ 999,90</p>
+            <button class="bid-btn">Dar lance</button>
+        </article>
+    </main>
+
 </body>
 </html>
