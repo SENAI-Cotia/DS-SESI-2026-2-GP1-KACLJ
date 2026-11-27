@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pagamento - KACLJ Leilões</title>
+
+    <link rel="stylesheet" href="../styles/pagamento.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="logo">
+            <h1>KACLJ</h1>
+            <span>LEILÕES</span>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="pagamento">
+
+            <h2>Finalizar pagamento</h2>
+
+            <p class="subtitulo">
+                Você está finalizando seu lance na BMW 320i.
+            </p>
+
+            <div class="resumo">
+
+                <h3>Resumo do arremate</h3>
+
+                <div class="linha">
+                    <span>Veículo:</span>
+                    <strong>BMW 320i 2.0 Turbo Flex</strong>
+                </div>
+
+                <div class="linha">
+                    <span>Participante:</span>
+                    <strong>Carlos Silva</strong>
+                </div>
+
+                <div class="linha">
+                    <span>Valor do lance:</span>
+                    <strong id="valor-arremate">Carregando...</strong>
+                </div>
+
+                <div class="linha total">
+                    <span>Total:</span>
+                    <strong id="total-pagar">Carregando...</strong>
+                </div>
+
+            </div>
+
+            <h3 class="titulo-forma">Escolha a forma de pagamento</h3>
+
+            <div class="opcoes">
+
+                <label class="opcao">
+                    <input type="radio" name="pagamento" value="pix">
+                    <span>PIX</span>
+                    <small>Pagamento instantâneo</small>
+                </label>
+
+                <label class="opcao">
+                    <input type="radio" name="pagamento" value="cartao">
+                    <span>Cartão de crédito</span>
+                    <small>Pagamento com cartão</small>
+                </label>
+
+                <label class="opcao">
+                    <input type="radio" name="pagamento" value="transferencia">
+                    <span>Transferência bancária</span>
+                    <small>Pagamento por transferência</small>
+                </label>
+
+            </div>
+
+            <p id="mensagem"></p>
+
+            <button id="confirmar-pagamento" type="button">
+                Confirmar pagamento
+            </button>
+
+            <button id="voltar-leilao" type="button">
+                Voltar ao leilão
+            </button>
+
+            <p class="aviso">
+                Ambiente demonstrativo. Nenhuma cobrança real será realizada.
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="../js/pagamento.js"></script>
+
+</body>
+</html>

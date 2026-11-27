@@ -1,0 +1,417 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: var(--botões);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* CABEÇALHO */
+
+.cabecalho {
+    height: 100px;
+    background-color: #781919;
+    border-bottom: 2px solid #E50914;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 30px;
+}
+
+.logo h1 {
+    font-size: 30px;
+}
+
+.logo span {
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #E50914;
+}
+
+.minha-conta {
+    color: #E50914;
+    text-decoration: none;
+    border: 1px solid #E50914;
+    padding: 12px 20px;
+    border-radius: 10px;
+}
+
+
+/* CONTEÚDO PRINCIPAL */
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 30px 4%;
+}
+
+
+/* GALERIA */
+
+.galeria {
+    width: 100%;
+}
+
+.foto-principal {
+    width: 100%;
+    height: 350px;
+    background-color: #1A1A1A;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.foto-principal img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.miniaturas {
+    display: flex;
+    gap: 15px;
+    margin-top: 12px;
+}
+
+.miniaturas img {
+    width: 25%;
+    height: 85px;
+    object-fit: cover;
+    background-color: #1A1A1A;
+    border: 2px solid #5c5a5a;
+    border-radius: 8px;
+}
+
+
+/* DETALHES DO VEÍCULO */
+
+.detalhes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.ao-vivo {
+    display: inline-block;
+    background-color: #A90009;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.informacao-carro h2 {
+    font-size: 29px;
+    margin: 20px 0 15px;
+}
+
+.informacao-carro p {
+    color: #333333;
+    line-height: 1.6;
+}
+
+.datas {
+    border-top: 1px solid #444;
+    margin-top: 25px;
+    padding-top: 20px;
+}
+
+.datas p {
+    margin-bottom: 15px;
+    color: rgb(49, 49, 49);
+}
+
+
+/* ÁREA DE LANCES */
+
+.area-lance {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.cronometro {
+    display: flex;
+    gap: 10px;
+}
+
+.cronometro div {
+    flex: 1;
+    background-color: #202020;
+    border: 1px solid #444;
+    padding: 12px 5px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.cronometro h2 {
+    font-size: 25px;
+}
+
+.cronometro span {
+    font-size: 13px;
+}
+
+.valor-atual {
+    background-color: #781919;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.valor-atual p {
+    font-size: 16px;
+}
+
+.valor-atual h2 {
+    font-size: 32px;
+    color: white;
+    margin: 10px 0;
+}
+
+.valor-atual span {
+    color: #FF3030;
+    font-size: 14px;
+}
+
+
+/* CAMPO DE LANCE */
+
+.area-lance label {
+    font-weight: bold;
+}
+
+.area-lance input {
+    width: 100%;
+    padding: 17px;
+    background-color: #202020;
+    border: 1px solid #555;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+.area-lance input:focus {
+    border-color: #E50914;
+}
+
+.area-lance button {
+    padding: 17px;
+    background-color: #E50914;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.area-lance button:hover {
+    background-color: #B8000A;
+}
+
+.area-lance small {
+    color: #999;
+}
+
+
+/* INFORMAÇÕES INFERIORES */
+
+.informacoes {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.2fr;
+    gap: 20px;
+    padding: 0 4% 35px;
+}
+
+.painel {
+    background-color: #151515;
+    border: 1px solid #444;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.painel h2 {
+    font-size: 19px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.linha {
+    display: flex;
+    gap: 10px;
+    margin: 12px 0;
+    font-size: 14px;
+}
+
+.linha span {
+    color: #AAA;
+}
+
+.descricao {
+    color: #DDD;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* HISTÓRICO DE LANCES */
+
+.historico {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+    font-size: 13px;
+}
+
+.historico strong {
+    color: white;
+    font-size: 14px;
+}
+
+.historico span {
+    color: #AAA;
+}
+
+
+/* RODAPÉ */
+
+.rodape {
+    border-top: 1px solid #444;
+    background-color: #080808;
+    padding: 25px 4%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.rodape div {
+    font-size: 13px;
+}
+
+.rodape h2 {
+    color: #E50914;
+    font-size: 17px;
+    max-width: 230px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1100px) {
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .informacoes {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .cabecalho nav {
+        gap: 15px;
+    }
+
+    .rodape {
+        flex-wrap: wrap;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .cabecalho {
+        height: auto;
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .detalhes {
+        grid-template-columns: 1fr;
+    }
+
+    .informacoes {
+        grid-template-columns: 1fr;
+    }
+
+    .foto-principal {
+        width: 100%;
+        height: 350px;
+        background-color: #1A1A1A;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .foto-principal img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .rodape {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+
+#mensagem-lance {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#mensagem-lance.erro {
+    color: #FF4040;
+    background-color: rgba(255, 0, 0, 0.08);
+    padding: 12px;
+    border-radius: 8px;
+}
+
+#mensagem-lance.sucesso {
+    color: #22C55E;
+    background-color: rgba(34, 197, 94, 0.08);
+    padding: 12px;
+    border-radius: 8px;
+}
+
