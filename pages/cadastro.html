@@ -1,11 +1,76 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <title>KACLJ Leilões - Login</title>
+  <link rel="stylesheet" href="../styles/estilo.css">
 </head>
 <body>
-    <h1>Home</h1>
+
+  
+  <header class="topo">
+    <div class="marca">
+      <img src="../img/img-1.png" alt="Ícone Martelo" class="icone-martelo">
+      <span class="nome-site">KACLJ<br>Leilões</span>
+    </div>
+  </header>
+
+  
+  <main class="fundo-principal">
+    
+    <div class="caixa-login">
+      <h1>Seja Bem-vindo</h1>
+      <p class="subtitulo">Faça login para acessar sua conta</p>
+
+      <form action="inicio.html">
+        <div class="campo">
+          <label>Email</label>
+          <input type="email" placeholder="seu@email.com">
+        </div>
+
+        <div class="campo">
+          <label>Senha</label>
+          <input type="password" placeholder="••••••••">
+        </div>
+
+        <div class="opcoes">
+          <label>
+            <input type="checkbox"> Lembrar-me
+          </label>
+          <a href="esqueci-senha.html" class="link-azul">Esqueceu a senha?</a>
+        </div>
+
+       <button type="submit" class="botao-entrar">Entrar</button>
+      </form>
+
+      <p class="texto-cadastro">
+        Não tem uma conta? <a href="#" class="link-azul">Cadastre-se</a>
+      </p>
+    </div>
+
+  </main>
+
+  
+  <footer class="rodape">
+    <div class="coluna">
+      <p>Plataforma completa da KACLJ leilões online. Participe dos melhores leilões e arremate produtos incríveis.</p>
+    </div>
+
+    <div class="coluna">
+      <h4>Informações</h4>
+      <a href="#">Termos de uso</a>
+      <a href="#">Regulamento</a>
+      <a href="#">LGPD</a>
+    </div>
+
+    <div class="coluna">
+      <h4>Contato</h4>
+      <p>Email: <u>KACLJleilao.br@gmail</u></p>
+      <p>Telefone: <u>44 91071880</u></p>
+      <br>
+      <p>Sistema de Leilões. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
 </body>
 </html>
