@@ -1,82 +1,83 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Imóveis - Leilão de Carros</title>
-  <link rel="stylesheet" href="../styles/carros.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEILÃO DE CARROS - Lances</title>
+    <link rel="stylesheet" href="../styles/categoria.css">
+</head>
+<body>
+    <header class="top-bar">
+        <a href="principal-home.html" class="icon-btn" aria-label="Início">
+            <img src="../img/casa-icone.png" alt="Início" class="icone-casa">
+        </a>
+        <!-- Lado Direito: Perfil -->
+        <a href="perfil.html" class="icon-btn" aria-label="Ir para o perfil">
+            <img src="../img/perfil-icone.png" alt="Foto de perfil" class="icone-barra icone-perfil">
+        </a>
+    </header>
 
+    <nav class="navbar">
+        <ul>
+            <li><a href="#" class="active">CARROS</a></li>
+            <li><a href="motos.html">MOTOS</a></li>
+            <li><a href="caminhao.html">CAMINHÕES</a></li>
+            <li><a href="lanchas.html">LANCHAS</a></li>
+        </ul>
+    </nav>
 
-  <header class="top-bar">
-   <img src="../img/casinha.png" alt="Logo da Empresa" class="logo">
-    <img src="../img/perfil.png" alt="Logo da Empresa" class="logo">
-  </header>
+    <section class="hero">
+        <div class="hero-image-container">
+            <div class="blob-bg"></div>
+            <img src="../img/carro-destaque.png" alt="Carro em destaque" class="hero-img">
+        </div>
+        <div class="hero-text">
+            <h1>ENCONTRE SEU <span class="highlight">CARRO</span><br>DOS SEUS SONHOS.</h1>
+        </div>
+    </section>
 
-  <nav class="navbar">
-    <ul>
-      <li><a href="#"  class="active">Carros</a></li>
-      <li><a href="motos.html">Motos</a></li>
-      <li><a href="caminhao.html">Caminhões</a></li>
-      <li><a href="#" >Lanchas</a></li>
-    </ul>
-  </nav>
-
-  <section class="hero">
-    <div class="hero-image-container">
-      <div class="blob-bg"></div>
-      <img src="../img/carro-destaque.png" alt="Caminhão em destaque" class="hero-img">
+    <div class="section-divider">
+        <span class="line"></span>
+        <h2>LANCES EM DESTAQUE</h2>
+        <span class="line"></span>
     </div>
-    <div class="hero-text">
-      <h1>ENCONTRE SEU <span class="highlight">CARRO</span><br>DOS SEUS SONHOS.</h1>
-    </div>
-  </section>
 
-  <div class="section-divider">
-    <span class="line"></span>
-    <h2>☆ LANCES EM DESTAQUE</h2>
-    <span class="line"></span>
-  </div>
+    <main class="products-grid">
+        <article class="product-card">
+            <div class="card-image-box">
+                <img src="../img/carro-1.png" alt="BYD Song Plus DM-i">
+            </div>
+            <h3 class="product-title">BYD Song Plus DM-i</h3>
+            <p class="product-price">R$ 30.000</p>
+            <button class="bid-btn">Dar lance</button>
+        </article>
 
-  <main class="products-grid">
-   
-    <article class="product-card">
-      <div class="card-image-box">
-        <img src="../img/carro-1.png" alt=" Scania Série R  ">
-      </div>
-      <h3 class="product-title">  BYD Song Plus  DM-i</h3>
-      <p class="product-price">R$30.000</p>
-      <button class="bid-btn">Dar Lance</button>
-    </article>
+        <article class="product-card">
+            <div class="card-image-box">
+                <img src="../img/carro-2.png" alt="BYD Song Plus">
+            </div>
+            <h3 class="product-title">BYD Song Plus</h3>
+            <p class="product-price">R$ 50.000</p>
+            <button class="bid-btn">Dar lance</button>
+        </article>
 
- 
-    <article class="product-card">
-      <div class="card-image-box">
-        <img src="../img/carro-2.png" alt="Caminhão Iveco Stralis">
-      </div>
-      <h3 class="product-title">  BYD Song Plus</h3>
-      <p class="product-price">R$50.000</p>
-      <button class="bid-btn">Dar Lance</button>
-    </article>
+        <article class="product-card">
+            <div class="card-image-box">
+                <img src="../img/carro-3.png" alt="Chevrolet Prisma - 2013">
+            </div>
+            <h3 class="product-title">Chevrolet Prisma - 2013</h3>
+            <p class="product-price">R$ 26.000</p>
+            <button class="bid-btn">Dar lance</button>
+        </article>
 
-    <article class="product-card">
-      <div class="card-image-box">
-        <img src="../img/carro-3.png" alt=" Isuzu Forward">
-      </div>
-      <h3 class="product-title"> Chevrolet Prisma - 2013</h3>
-      <p class="product-price">R$ 26.000</p>
-      <button class="bid-btn">Dar Lance</button>
-    </article>
-
- 
-    <article class="product-card">
-      <div class="card-image-box">
-        <img src="../img/carro-4.png" alt="Lancha Phantom 290">
-      </div>
-      <h3 class="product-title">Autobianchi Bianchina</h3>
-      <p class="product-price">R$ 4.000</p>
-      <button class="bid-btn">Dar Lance</button>
-    </article>
-
-  </main>
-
+        <article class="product-card">
+            <div class="card-image-box">
+                <img src="../img/carro-4.png" alt="Autobianchi Bianchina">
+            </div>
+            <h3 class="product-title">Autobianchi Bianchina</h3>
+            <p class="product-price">R$ 4.000</p>
+            <button class="bid-btn">Dar lance</button>
+        </article>
+    </main>
 </body>
+</html>
