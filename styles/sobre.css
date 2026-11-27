@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #222222;
+    background-color: #ffffff;
+    line-height: 1.5;
+}
+
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+
+.topo, .rodape {
+    background-color: #781919; 
+    color: #ffffff;
+    padding: 22px 0;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icone-martelo {
+    width: 48px;
+    height: 48px;
+    color: #ffffff;
+}
+
+.logo-texto {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Cinzel', serif;
+    font-size: 1.35rem;
+    line-height: 1.1;
+    letter-spacing: 1px;
+}
+
+
+.conteudo-principal {
+    padding: 70px 0 90px 0;
+}
+
+.bloco-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    margin-bottom: 80px;
+}
+
+.bloco-info:last-child {
+    margin-bottom: 0;
+}
+
+.coluna-texto {
+    flex: 1;
+}
+
+.coluna-texto h2 {
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    margin-bottom: 25px;
+    color: #1a1a1a;
+}
+
+.coluna-texto p {
+    font-size: 0.92rem;
+    text-align: justify;
+    margin-bottom: 16px;
+    color: #2b2b2b;
+}
+
+.coluna-imagem {
+    flex: 1.1;
+}
+
+.coluna-imagem img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 14px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    object-fit: cover;
+}
+
+
+.rodape {
+    padding: 35px 0;
+}
+
+.rodape-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.rodape-endereco {
+    font-size: 0.78rem;
+    line-height: 1.6;
+    color: #f0e6e6;
+}
+
+.rodape-contato {
+    font-size: 0.85rem;
+    line-height: 1.8;
+}
+
+
+@media (max-width: 850px) {
+    .bloco-info {
+        flex-direction: column;
+        gap: 30px;
+        margin-bottom: 60px;
+    }
+
+ 
+    .bloco-info.invertido {
+        flex-direction: column-reverse;
+    }
+
+    .rodape-conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+}

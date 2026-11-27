@@ -1,11 +1,192 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>KACIJ Leilões - Página Inicial</title>
+   
+    <link rel="stylesheet" href="../styles/home.css">
+    
 </head>
 <body>
-    <h1>Home</h1>
+
+    
+<header class="topo">
+    <div class="logo">
+        <i class="fa-solid fa-gavel"></i>
+        <img src="../img.ana/logo.test.png" alt="Logo KACIJ">
+    </div>
+
+    <a href="login.html" class="perfil-btn" title="Minha Conta">
+        <img src="../img.ana/icony.perfil.png" alt="Perfil" class="img-topo-direita">
+    </a>
+</header>
+
+    <main class="container">
+       
+        <div class="busca-container">
+            <div class="barra-busca">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="O que você está procurando?">
+            </div>
+        </div>
+
+        
+        <section class="categorias-grid">
+            <a href="carros.html" class="categoria-card">
+                <img src="../img.ana/automoveis.png" alt="Automóveis">
+                <span>Automóveis</span>
+            </a>
+
+            <a href="aneis.html" class="categoria-card">
+                <img src="../img.ana/joias.png" alt="Joias">
+                <span>Joias</span>
+            </a>
+
+            <a href="camiseta.html" class="categoria-card">
+                <img src="../img.ana/roupas.png" alt="Roupas">
+                <span>Roupas</span>
+            </a>
+
+            <a href="imoveis.html" class="categoria-card">
+                <img src="../img.ana/imoveis.png" alt="Imóveis">
+                <span>Imóveis</span>
+            </a>
+
+            <a href="sapatos.html" class="categoria-card">
+                <img src="../img.ana/sapatos.png" alt="Sapatos">
+                <span>Sapatos</span>
+            </a>
+
+            <a href="animais.html" class="categoria-card">
+                <img src="../img.ana/animais.png" alt="Animais">
+                <span>Animais</span>
+            </a>
+        </section>
+
+        
+        <section class="vitrine-secao">
+            <img src="../img.ana/casas.png" alt="Banner Imóveis" class="banner-largo">
+            <h2 class="titulo-secao">Novos lances</h2>
+            
+            <div class="produtos-grid">
+                <div class="produto-card">
+                    <img src="../img.ana/casa1.png" alt="Casa 1">
+                    <p class="produto-titulo">Casa 250 m² / 380 m²</p>
+                    <p class="produto-preco">R$ 850.000,00</p>
+                </div>
+                <div class="produto-card">
+                    <img src="../img.ana/casa2.png" alt="Casa 2">
+                    <p class="produto-titulo">Casa 180 m² / 240 m²</p>
+                    <p class="produto-preco">R$ 620.000,00</p>
+                </div>
+                <div class="produto-card">
+                    <img src="../img.ana/casa3.png " alt="Casa 3">
+                    <p class="produto-titulo">Casa 300 m² / 450 m²</p>
+                    <p class="produto-preco">R$ 1.150.000,00</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="vitrine-secao">
+            <img src="../img.ana/carros.png" alt="Banner Carros" class="banner-largo">
+            <h2 class="titulo-secao">Novos lances</h2>
+            
+            <div class="produtos-grid">
+                <div class="produto-card">
+                    <img src="../img.ana/carro1.png" alt="Carro Esportivo Preto">
+                    <p class="produto-titulo">Esportivo GT</p>
+                    <p class="produto-preco">R$ 490.000,00</p>
+                </div>
+                <div class="produto-card">
+                    <img src="../img.ana/carro2.png" alt="Supercarro Azul">
+                    <p class="produto-titulo">McLaren P1</p>
+                    <p class="produto-preco">R$ 1.800.000,00</p>
+                </div>
+                <div class="produto-card">
+                    <img src="../img.ana/carro3.png" alt="Esportivo Vermelho">
+                    <p class="produto-titulo">Ferrari 488 GTB</p>
+                    <p class="produto-preco">R$ 1.450.000,00</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="vitrine-secao">
+            <img src="../img.ana/cavalos.png" alt="Banner Cavalos" class="banner-largo">
+            <h2 class="titulo-secao">Novos lances</h2>
+            
+            <div class="produtos-grid">
+                <div class="produto-card">
+                    <img src="../img.ana/cavalo1.png" alt="Cavalo Castanho">
+                    <p class="produto-titulo">Cavalo Puro Sangue Inglês</p>
+                    <p class="produto-preco">R$ 45.000,00</p>
+                </div>
+                <div class="produto-card">
+                    <img src="../img.ana/cavalo2.png" alt="Cavalo Alazão">
+                    <p class="produto-titulo">Cavalo Quarto de Milha</p>
+                    <p class="produto-preco">R$ 38.000,00</p>
+                </div>
+                <div class="produto-card">
+                    <img src="../img.ana/cavalo3.png" alt="Cavalo Branco">
+                    <p class="produto-titulo">Mangalarga Marchador</p>
+                    <p class="produto-preco">R$ 52.000,00</p>
+                </div>
+            </div>
+        </section>
+
+       
+        <section class="recomendacoes-secao">
+            <h2 class="titulo-secao">RECOMENDAÇÕES:</h2>
+            
+            <div class="recomendacoes-grid">
+                <div class="rec-card">
+                    <div class="rec-topo">
+                        <span>Marcos <i class="fa-solid fa-car"></i></span>
+                        <span>★★★★★</span>
+                    </div>
+                    <p>"Excelente plataforma, arrematei meu carro com total segurança e transparência."</p>
+                </div>
+
+                <div class="rec-card">
+                    <div class="rec-topo">
+                        <span>Camila <i class="fa-solid fa-bag-shopping"></i></span>
+                        <span>★★★★★</span>
+                    </div>
+                    <p>"Atendimento impecável e entrega super rápida dos lotes arrematados!"</p>
+                </div>
+
+                <div class="rec-card">
+                    <div class="rec-topo">
+                        <span>Lucas <i class="fa-solid fa-house"></i></span>
+                        <span>★★★★★</span>
+                    </div>
+                    <p>"Consegui um ótimo negócio no leilão de imóveis. Recomendo a todos."</p>
+                </div>
+            </div>
+
+            <div class="sobre-container">
+                <a href="sobre_nos.html" class="btn-sobre">SOBRE NÓS</a>
+            </div>
+        </section>
+    </main>
+
+    
+    <footer class="rodape">
+        <div class="rodape-info">
+            <p>Escritório Central: Av. Paulista, 1000 - São Paulo/SP</p>
+            <p>CNPJ: 00.000.000/0001-00</p>
+        </div>
+        <div class="logo-rodape">
+            <i class="fa-solid fa-gavel"></i>
+            <span>KACIJ Leilões</span>
+        </div>
+        <div class="rodape-contato">
+            <p>E-mail: kacij.leiloes@outlook.com</p>
+            <p>WhatsApp: (11) 99999-9999</p>
+        </div>
+    </footer>
+
 </body>
 </html>
