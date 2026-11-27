@@ -112,9 +112,6 @@ body {
   cursor: pointer;
 }
 
-.botao-entrar:hover {
-  background-color: #5c110d;
-}
 
 .texto-cadastro {
   margin-top: 20px;
