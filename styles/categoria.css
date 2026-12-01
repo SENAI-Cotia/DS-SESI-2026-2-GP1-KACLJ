@@ -1,0 +1,252 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #111111;
+}
+
+/* Variáveis de Cores */
+:root {
+    --cor-vinho: #781919;
+    --cor-vinho-hover: #5c1212;
+}
+
+
+.top-bar {
+    position: relative;
+    width: 100%;
+    height: 65px;
+    background-color: var(--cor-vinho);
+    padding: 0 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.logo-central-link {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+}
+
+.logo-central {
+    height: 80px; 
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+
+
+.icone-casa,
+.top-bar .logo:first-child {
+    width: 50px;
+    height: 30px;
+    object-fit: contain;
+    display: block;
+}
+
+.icone-perfil,
+.top-bar .logo:last-child {
+    width: 50px;
+    height: 30px;
+    object-fit: contain;
+    display: block;
+    transform: scale(1.45); 
+}
+
+
+.icon-btn {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    transition: opacity 0.2s;
+}
+
+.icon-btn:hover {
+    opacity: 0.8;
+}
+
+.navbar {
+    padding: 20px 0;
+    text-align: center;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #111111;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    padding-bottom: 4px;
+}
+
+.navbar a.active,
+.navbar a:hover {
+    border-bottom: 1.5px solid #781919;
+}
+
+.hero {
+  
+    max-width: 1100 px;
+    margin: 20px auto 50px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.hero-image-container {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.blob-bg {
+    position: absolute;
+    width: 320px;
+    height: 260px;
+    background-color: var(--cor-vinho);
+    border-radius: 58% 42% 65% 35% / 48% 58% 42% 52%;
+    z-index: 1;
+    transform: rotate(-10deg);
+}
+
+.hero-img {
+    position: relative;
+    z-index: 2;
+    max-width: 70%;
+    max-height: 280px;
+    object-fit: contain;
+}
+
+.hero-text h1 {
+    font-size: 36px;
+    font-weight: normal;
+    line-height: 1.4;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.hero-text .highlight {
+    color: var(--cor-vinho);
+}
+
+.section-divider {
+    max-width: 1150px;
+    margin: 0 auto 35px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.section-divider .line {
+    flex: 1;
+    height: 1.5px;
+    background-color: #222222;
+    max-width: 280px;
+}
+
+.section-divider h2 {
+    font-size: 20px;
+    font-weight: normal;
+    letter-spacing: 1.5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.products-grid {
+    max-width: 1300px;
+    margin: 0 auto 60px;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.card-image-box {
+    background-color: var(--cor-vinho);
+    width: 100%;
+    height: 310px;
+    border-radius: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.card-image-box img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .card-image-box img {
+    transform: scale(1.05);
+}
+
+.product-title {
+    font-size: 14px;
+    font-weight: normal;
+    color: #111111;
+    margin-bottom: 6px;
+    min-height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-price {
+    font-size: 17px;
+    color: #111111;
+    margin-bottom: 10px;
+}
+
+.bid-btn {
+    background-color: var(--cor-vinho);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 28px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.bid-btn:hover {
+    background-color: var(--cor-vinho-hover);
+}
