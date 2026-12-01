@@ -1,4 +1,3 @@
-
 * {
   margin: 0;
   padding: 0;
@@ -11,7 +10,6 @@ body {
   flex-direction: column;
   min-height: 100vh;
 }
-
 
 .topo {
   background-color: #7c1813;
@@ -103,7 +101,6 @@ body {
   background-color: #5c110d;
 }
 
-
 .lembrar {
   margin-top: 30px;
   padding-left: 15px;
@@ -118,7 +115,6 @@ body {
   cursor: pointer;
 }
 
-
 .bolinha {
   appearance: none;
   width: 15px;
@@ -129,6 +125,25 @@ body {
 }
 
 .bolinha:checked {
-  background-color: #7c1813;
-  border-color: #7c1813;
+  background-color: #000000;
+  border-color: #000000;
+}
+
+.voltar-login {
+  margin-top: 12px;
+  padding-left: 15px;
+}
+
+.link-azul {
+  display: inline-block;
+  font-size: 13px;
+  color: #4b7bb5;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.link-azul:hover {
+  color: #355b8a;
+  text-decoration: underline;
+  transform: translateX(-3px);
 }

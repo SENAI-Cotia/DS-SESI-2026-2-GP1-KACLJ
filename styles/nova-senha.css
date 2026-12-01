@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #1a1a1a;
+}
+
+/* Cabeçalho vinho */
+.topo {
+    background-color: #7b1814;
+    padding: 14px 48px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #ffffff;
+}
+
+.icone-martelo {
+    height: 44px;
+    width: auto;
+}
+
+.nome-site {
+    font-family: Georgia,serif;
+    font-weight: bold;
+    line-height: 1.15;
+    letter-spacing: 0.5px;
+}
+
+/* Fundo com a imagem do martelo/casa escurecida */
+.fundo-principal {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    /* Ajuste o caminho abaixo para a imagem de fundo do seu projeto */
+    background: linear-gradient(rgba(0, 0, 0, 0.52), rgba(0, 0, 0, 0.65)),
+                url('../img/img-2.png') center/cover no-repeat;
+}
+
+/* Card branco equilibrado para dois campos */
+.caixa-login {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 480px;
+    padding: 46px 48px;
+    border-radius: 10px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+}
+
+.titulo-login {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: #141414;
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Label maior */
+.campo label {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #222222;
+    margin-bottom: 8px;
+    padding-left: 4px;
+}
+
+/* Espaçamento ajustado entre o 1º e o 2º campo */
+.campo input {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid #cccccc;
+    border-radius: 30px;
+    font-size: 0.95rem;
+    color: #222222;
+    background-color: #fafafa;
+    outline: none;
+    margin-bottom: 18px;
+    transition: all 0.25s ease;
+}
+
+/* Dá um pouco mais de espaço apenas antes do botão Confirmar */
+.campo:last-of-type input {
+    margin-bottom: 26px;
+}
+
+.campo input::placeholder {
+    color: #999999;
+}
+
+.campo input:focus {
+    background-color: #ffffff;
+    border-color: #7b1814;
+    box-shadow: 0 0 0 3px rgba(123, 24, 20, 0.12);
+}
+
+.botao-entrar {
+    width: 100%;
+    padding: 14px;
+    background-color: #7b1814;
+    color: #ffffff;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    cursor: pointer;
+}
+
+.botao-entrar:hover {
+    background-color: #5e110e;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(123, 24, 20, 0.4);
+}
+
+
+.voltar-login {
+    margin-top: 22px;
+    text-align: left;
+    padding-left: 6px;
+}
+
+.link-azul {
+    display: inline-block;
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: #4b7bb5;
+    text-decoration: none;
+}
+
+.link-azul:hover {
+    color: #355b8a;
+    text-decoration: underline;
+}
