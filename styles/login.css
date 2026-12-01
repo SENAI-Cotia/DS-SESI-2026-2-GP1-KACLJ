@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #1f1f1f;
+}
+
+.topo {
+    background-color: #6b1a14;
+    padding: 14px 40px;
+    display: flex;
+    align-items: center;
+    border-bottom: 16px solid #6b1a14;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ffffff;
+}
+
+.icone-martelo {
+    height: 48px;
+    width: auto;
+}
+
+.nome-site {
+    font-family: Georgia, serif;
+    font-size: 1.35rem;
+    line-height: 1.1;
+}
+
+.fundo-principal {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 48px 20px;
+    background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.35)),
+                url('../img/img-2.png') center/cover no-repeat;
+}
+
+.caixa-login {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 390px;
+    padding: 36px 40px 32px;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+.titulo-login {
+    font-size: 1.7rem;
+    font-weight: 500;
+    color: #111111;
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.subtitulo-login {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #111111;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.campo label {
+    font-size: 0.82rem;
+    color: #222222;
+    margin-bottom: 5px;
+}
+
+.campo input {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid #6b1a14;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    color: #222222;
+    background-color: #ffffff;
+    outline: none;
+}
+
+.campo input::placeholder {
+    color: #6b1a14;
+}
+
+.campo input:focus {
+    border-color: #6b1a14;
+}
+
+.opcoes-login {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+    margin-bottom: 24px;
+}
+
+.lembrar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.88rem;
+    color: #111111;
+    cursor: pointer;
+}
+
+.lembrar input[type="checkbox"] {
+    width: 14px;
+    height: 14px;
+    accent-color: #6b1a14;
+    cursor: pointer;
+}
+
+.link-azul {
+    font-size: 0.72rem;
+    color: #4b7bb5;
+    text-decoration: none;
+}
+
+.link-azul:hover {
+    text-decoration: underline;
+    color: #355b8a;
+}
+
+.botao-entrar {
+    width: 100%;
+    padding: 10px;
+    background-color: #6b1a14;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.botao-entrar:hover {
+    background-color: #52130e;
+}
+
+.texto-cadastro {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 0.72rem;
+    color: #6b1a14;
+}
+
+.rodape {
+    background-color: #6b1a14;
+    color: #ffffff;
+    padding: 28px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 32px;
+    flex-wrap: wrap;
+}
+
+.rodape-sobre {
+    max-width: 310px;
+    font-size: 0.82rem;
+    line-height: 1.45;
+}
+
+.rodape-contato h3 {
+    font-size: 0.88rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.rodape-info ul {
+    list-style: none;
+}
+
+.rodape-info li {
+    margin-bottom: 10px;
+}
+
+.rodape-info a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.rodape-info a:hover {
+    text-decoration: underline;
+}
+
+.rodape-contato p {
+    font-size: 0.82rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.rodape-contato a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.rodape-contato .direitos {
+    margin-top: 12px;
+    margin-bottom: 0;
+}
