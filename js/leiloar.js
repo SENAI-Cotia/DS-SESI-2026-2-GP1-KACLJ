@@ -1,37 +1,49 @@
-// ======================================
-// CRONÔMETRO
-// ======================================
+let restante = 30;
+let timer;
 
-const dataFinal = new Date("2026-11-27T17:00:00").getTime();
+function atualizarCronometro() {
 
-const timer = setInterval(function () {
-    const distancia = dataFinal - new Date().getTime();
+    document.getElementById("dias").innerText = "00";
+    document.getElementById("horas").innerText = "00";
+    document.getElementById("minutos").innerText = "00";
 
-    if (distancia <= 0) {
+    document.getElementById("segundos").innerText =
+        String(restante).padStart(2, "0");
+
+    if (restante <= 0) {
+
         clearInterval(timer);
-        document.querySelector(".cronometro").innerHTML =
-            "<h2>LEILÃO ENCERRADO!</h2>";
+
+        document.getElementById("tela-vitoria").style.display = "flex";
+
         return;
     }
 
-    document.getElementById("dias").innerText =
-        String(Math.floor(distancia / 86400000)).padStart(2, "0");
+    restante--;
+}
 
-    document.getElementById("horas").innerText =
-        String(Math.floor((distancia % 86400000) / 3600000)).padStart(2, "0");
+atualizarCronometro();
 
-    document.getElementById("minutos").innerText =
-        String(Math.floor((distancia % 3600000) / 60000)).padStart(2, "0");
-
-    document.getElementById("segundos").innerText =
-        String(Math.floor((distancia % 60000) / 1000)).padStart(2, "0");
-
-}, 1000);
+timer = setInterval(atualizarCronometro, 1000);
 
 
-// ======================================
-// SISTEMA DE LANCES
-// ======================================
+document.getElementById("fechar-vitoria").addEventListener("click", function () {
+
+    document.getElementById("tela-vitoria").style.display = "none";
+
+});
+
+
+document.getElementById("ver-detalhes").addEventListener("click", function () {
+
+    document.getElementById("tela-vitoria").style.display = "none";
+
+    document.getElementById("historico-lances").scrollIntoView({
+        behavior: "smooth"
+    });
+
+});
+
 
 const incremento = 500;
 
@@ -131,10 +143,6 @@ if (lanceConfirmado) {
 
 atualizarPagina();
 
-
-// ======================================
-// BOTÃO ENVIAR LANCE
-// ======================================
 
 botaoLance.addEventListener("click", function () {
 

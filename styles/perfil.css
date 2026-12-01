@@ -1,4 +1,3 @@
-
 * {
   margin: 0;
   padding: 0;
@@ -8,13 +7,11 @@
 body {
   display: flex;
   font-family: Arial, sans-serif;
-  background: #fff;
+  background: white;
   color: #222;
 }
 
-/* MENU LATERAL */
-
-.sidebar {
+.menu-lateral {
   width: 200px;
   min-height: 100vh;
   background: #801c19;
@@ -23,18 +20,18 @@ body {
   flex-shrink: 0;
 }
 
-.sidebar h2 {
+.menu-lateral h2 {
   margin-bottom: 45px;
   font-size: 20px;
 }
 
-.sidebar nav {
+.links-menu {
   display: flex;
   flex-direction: column;
   gap: 18px;
 }
 
-.sidebar a {
+.links-menu a {
   color: white;
   text-decoration: none;
   font-size: 13px;
@@ -42,36 +39,32 @@ body {
   border-radius: 4px;
 }
 
-.sidebar a.active {
+.links-menu .ativo {
   background: white;
   color: #801c19;
   font-weight: bold;
 }
 
-/* CONTEÚDO PRINCIPAL */
-
-.main-content {
+.conteudo-principal {
   flex: 1;
   min-width: 0;
   padding: 25px;
 }
 
-/* PERFIL */
-
-.profile-header {
+.cabecalho-perfil {
   display: flex;
   align-items: center;
   justify-content: space-between;
   margin-bottom: 25px;
 }
 
-.user {
+.usuario {
   display: flex;
   align-items: center;
   gap: 15px;
 }
 
-.user img {
+.usuario img {
   width: 65px;
   height: 65px;
   border-radius: 50%;
@@ -79,61 +72,62 @@ body {
   object-fit: cover;
 }
 
-.user h2 {
+.usuario h2 {
   color: #801c19;
   font-size: 18px;
 }
 
-.user small {
+.usuario p {
   color: #801c19;
+  font-size: 12px;
+  margin-top: 3px;
 }
 
-.status {
+.situacao {
   color: #00bd58;
   font-size: 12px;
 }
 
-/* RESUMO */
-
-.summary {
+.resumo {
   border: 2px solid #e3e3e3;
   border-radius: 5px;
   padding: 15px;
   margin-bottom: 55px;
 }
 
-.summary h3 {
+.resumo h3 {
   font-size: 11px;
   margin-bottom: 15px;
 }
 
-.summary-items {
+.itens-resumo {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
 }
 
-.summary-items > div {
+.itens-resumo > div {
   text-align: center;
   padding: 10px;
-  border-right: 1px solid #aaa;
+  border-right: none;
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
-.summary-items > div:last-child {
+.itens-resumo > div:last-child {
   border-right: none;
 }
 
-.summary-items h4 {
+.itens-resumo h4 {
   font-size: 10px;
 }
 
-.summary-items strong {
+.valor {
   font-size: 18px;
+  font-weight: bold;
 }
 
-.summary-items button {
+.itens-resumo button {
   background: none;
   border: none;
   font-weight: bold;
@@ -141,16 +135,17 @@ body {
   cursor: pointer;
 }
 
-/* CARDS */
 
-.dashboard {
+/* CARDS DOS LEILÕES */
+
+.painel {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(180px, 1.5fr);
   gap: 15px;
   align-items: stretch;
 }
 
-.auction-card {
+.cartao-leilao {
   border: 1px solid #222;
   border-radius: 6px;
   padding: 10px;
@@ -158,124 +153,93 @@ body {
   min-width: 0;
 }
 
-.auction-card img {
+.cartao-leilao img {
   width: 100%;
-  height: 75px;
-  object-fit: cover;
+  height: 90px;
+  object-fit: contain;
+  background: #f3f3f3;
   border-radius: 7px;
 }
 
-.auction-card h3 {
+.cartao-leilao h3 {
   font-size: 12px;
   margin: 7px 0;
 }
 
-.auction-card strong {
+.cartao-leilao .preco {
   font-size: 13px;
+  font-weight: bold;
 }
 
-.auction-card p {
+.cartao-leilao p {
   font-size: 10px;
   margin-top: 20px;
   white-space: nowrap;
 }
 
-.progress {
+
+/* BARRA DE PROGRESSO */
+
+.progresso {
   background: #aaa;
   height: 5px;
   border-radius: 10px;
   margin-top: 8px;
 }
 
-.progress span {
+.progresso span {
   display: block;
   height: 100%;
   background: #801c19;
   border-radius: 10px;
 }
 
-/* ATIVIDADES RECENTES */
-
-.recent {
-  border: 1px solid #222;
-  border-radius: 6px;
-  padding: 10px;
-  min-width: 0;
-}
-
-.recent h3 {
-  font-size: 10px;
-  margin-bottom: 7px;
-}
-
-.recent-item {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  border: 1px solid #aaa;
-  border-radius: 5px;
-  padding: 5px;
-  margin-bottom: 7px;
-}
-
-.recent-item span {
-  font-size: 23px;
-}
-
-.recent-item div {
-  display: flex;
-  flex-direction: column;
-  font-size: 9px;
-}
-
-/* RESPONSIVIDADE */
-
 @media (max-width: 900px) {
-  .dashboard {
+  .painel {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 600px) {
+
   body {
     flex-direction: column;
   }
 
-  .sidebar {
+  .menu-lateral {
     width: 100%;
     min-height: auto;
     padding: 15px;
   }
 
-  .sidebar h2 {
+  .menu-lateral h2 {
     margin-bottom: 15px;
   }
 
-  .sidebar nav {
+  .links-menu {
     flex-direction: row;
     flex-wrap: wrap;
     gap: 5px;
   }
 
-  .main-content {
+  .conteudo-principal {
     padding: 15px;
   }
 
-  .summary {
+  .resumo {
     margin-bottom: 25px;
   }
 
-  .summary-items {
+  .itens-resumo {
     grid-template-columns: 1fr;
   }
 
-  .summary-items > div {
+  .itens-resumo > div {
     border-right: none;
     border-bottom: 1px solid #ddd;
   }
 
-  .dashboard {
+  .painel {
     grid-template-columns: 1fr;
   }
 }
-

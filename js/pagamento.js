@@ -1,7 +1,3 @@
-// ======================================
-// CARREGAR O VALOR DO LANCE
-// ======================================
-
 const valorSalvo = sessionStorage.getItem("lancePendente");
 
 const valorArremate = document.getElementById("valor-arremate");
@@ -38,9 +34,6 @@ if (valorSalvo === null || !Number.isFinite(Number(valorSalvo)) || Number(valorS
 }
 
 
-// ======================================
-// CONFIRMAR PAGAMENTO
-// ======================================
 
 botaoConfirmar.addEventListener("click", function () {
 
@@ -108,9 +101,6 @@ botaoConfirmar.addEventListener("click", function () {
 });
 
 
-// ======================================
-// BOTÃO VOLTAR
-// ======================================
 
 botaoVoltar.addEventListener("click", function () {
 

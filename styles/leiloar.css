@@ -1,21 +1,13 @@
-
-/* CONFIGURAÇÕES GERAIS */
-
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
-
 
 body {
-    background-color: var(--botões);
-    color: white;
+    background-color: white;
+    color: black;
     font-family: Arial, Helvetica, sans-serif;
 }
-
-
-/* CABEÇALHO */
 
 .cabecalho {
     height: 100px;
@@ -30,11 +22,13 @@ body {
 
 .logo h1 {
     font-size: 30px;
+    color: white;
 }
 
 .logo span {
     letter-spacing: 5px;
     font-size: 12px;
+    color: white;
 }
 
 nav {
@@ -45,7 +39,6 @@ nav {
 nav a {
     text-decoration: none;
     color: white;
-    transition: 0.3s;
 }
 
 nav a:hover {
@@ -60,21 +53,14 @@ nav a:hover {
     border-radius: 10px;
 }
 
-
-/* CONTEÚDO PRINCIPAL */
-
 .container {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    display: flex;
     gap: 30px;
     padding: 30px 4%;
 }
 
-
-/* GALERIA */
-
 .galeria {
-    width: 100%;
+    width: 50%;
 }
 
 .foto-principal {
@@ -106,18 +92,20 @@ nav a:hover {
     border-radius: 8px;
 }
 
-
-/* DETALHES DO VEÍCULO */
-
 .detalhes {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    width: 50%;
+    display: flex;
     gap: 25px;
+}
+
+.informacao-carro {
+    width: 50%;
 }
 
 .ao-vivo {
     display: inline-block;
     background-color: #A90009;
+    color: white;
     padding: 8px 15px;
     border-radius: 20px;
     font-size: 13px;
@@ -127,6 +115,7 @@ nav a:hover {
 .informacao-carro h2 {
     font-size: 29px;
     margin: 20px 0 15px;
+    color: black;
 }
 
 .informacao-carro p {
@@ -142,13 +131,14 @@ nav a:hover {
 
 .datas p {
     margin-bottom: 15px;
-    color: rgb(49, 49, 49);
+    color: #333333;
 }
 
 
 /* ÁREA DE LANCES */
 
 .area-lance {
+    width: 50%;
     display: flex;
     flex-direction: column;
     gap: 15px;
@@ -160,7 +150,7 @@ nav a:hover {
 }
 
 .cronometro div {
-    flex: 1;
+    width: 25%;
     background-color: #202020;
     border: 1px solid #444;
     padding: 12px 5px;
@@ -170,10 +160,12 @@ nav a:hover {
 
 .cronometro h2 {
     font-size: 25px;
+    color: white;
 }
 
 .cronometro span {
     font-size: 13px;
+    color: white;
 }
 
 .valor-atual {
@@ -182,6 +174,7 @@ nav a:hover {
     text-align: center;
     border-radius: 10px;
     margin-top: 10px;
+    color: white;
 }
 
 .valor-atual p {
@@ -199,9 +192,6 @@ nav a:hover {
     font-size: 14px;
 }
 
-
-/* CAMPO DE LANCE */
-
 .area-lance label {
     font-weight: bold;
 }
@@ -209,16 +199,12 @@ nav a:hover {
 .area-lance input {
     width: 100%;
     padding: 17px;
+    box-sizing: border-box;
     background-color: #202020;
     border: 1px solid #555;
     border-radius: 8px;
     color: white;
     font-size: 16px;
-    outline: none;
-}
-
-.area-lance input:focus {
-    border-color: #E50914;
 }
 
 .area-lance button {
@@ -230,7 +216,6 @@ nav a:hover {
     font-size: 17px;
     font-weight: bold;
     cursor: pointer;
-    transition: 0.3s;
 }
 
 .area-lance button:hover {
@@ -241,21 +226,19 @@ nav a:hover {
     color: #999;
 }
 
-
-/* INFORMAÇÕES INFERIORES */
-
 .informacoes {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1.2fr;
+    display: flex;
     gap: 20px;
     padding: 0 4% 35px;
 }
 
 .painel {
+    width: 33%;
     background-color: #151515;
     border: 1px solid #444;
     border-radius: 10px;
     padding: 20px;
+    color: white;
 }
 
 .painel h2 {
@@ -282,9 +265,6 @@ nav a:hover {
     line-height: 1.8;
 }
 
-
-/* HISTÓRICO DE LANCES */
-
 .historico {
     display: flex;
     justify-content: space-between;
@@ -304,8 +284,9 @@ nav a:hover {
     color: #AAA;
 }
 
-
-/* RODAPÉ */
+.historico p {
+    color: white;
+}
 
 .rodape {
     border-top: 1px solid #444;
@@ -316,6 +297,8 @@ nav a:hover {
     align-items: center;
     justify-content: space-between;
     gap: 20px;
+
+    color: white;
 }
 
 .rodape div {
@@ -329,72 +312,6 @@ nav a:hover {
 }
 
 
-/* RESPONSIVIDADE */
-
-@media (max-width: 1100px) {
-
-    .container {
-        grid-template-columns: 1fr;
-    }
-
-    .informacoes {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .cabecalho nav {
-        gap: 15px;
-    }
-
-    .rodape {
-        flex-wrap: wrap;
-    }
-
-}
-
-@media (max-width: 650px) {
-
-    .cabecalho {
-        height: auto;
-        padding: 20px;
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    nav {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    .detalhes {
-        grid-template-columns: 1fr;
-    }
-
-    .informacoes {
-        grid-template-columns: 1fr;
-    }
-
-    .foto-principal {
-        width: 100%;
-        height: 350px;
-        background-color: #1A1A1A;
-        border-radius: 10px;
-        overflow: hidden;
-    }
-
-    .foto-principal img{
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-    }
-
-    .rodape {
-        flex-direction: column;
-        text-align: center;
-    }
-
-}
-
-
 #mensagem-lance {
     margin-top: 10px;
     font-size: 14px;
@@ -403,15 +320,100 @@ nav a:hover {
 
 #mensagem-lance.erro {
     color: #FF4040;
-    background-color: rgba(255, 0, 0, 0.08);
+    background-color: #330000;
     padding: 12px;
     border-radius: 8px;
 }
 
 #mensagem-lance.sucesso {
     color: #22C55E;
-    background-color: rgba(34, 197, 94, 0.08);
+    background-color: #003300;
     padding: 12px;
     border-radius: 8px;
 }
 
+#mensagem-leilao {
+    color: #E50914;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.fundo-vitoria {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 20px;
+}
+
+.janela-vitoria {
+    background: #151515;
+    border: 2px solid #781919;
+    border-radius: 15px;
+    padding: 35px;
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    color: white;
+}
+
+.janela-vitoria h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.janela-vitoria h2 {
+    color: #E50914;
+    margin-bottom: 15px;
+}
+
+.janela-vitoria p {
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+.detalhes-vitoria {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.detalhes-vitoria span {
+    color: #999;
+    font-size: 12px;
+}
+
+.detalhes-vitoria strong {
+    margin-bottom: 10px;
+}
+
+.janela-vitoria button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+#ver-detalhes {
+    background: #781919;
+    color: white;
+}
+
+#fechar-vitoria {
+    background: transparent;
+    border: 1px solid #777;
+    color: white;
+}
