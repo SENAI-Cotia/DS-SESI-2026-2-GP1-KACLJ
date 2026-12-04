@@ -22,16 +22,11 @@ body {
     padding: 0 8%;
 }
 
-.logo h1 {
-    font-size: 30px;
+.logo img {
+    width: 180px;
+    height: auto;
+    display: block;
 }
-
-.logo span {
-    letter-spacing: 5px;
-    font-size: 12px;
-}
-
-/* CONTEÚDO */
 
 .container {
     display: flex;
@@ -57,8 +52,6 @@ body {
     color: #aaa;
     margin-bottom: 30px;
 }
-
-/* RESUMO */
 
 .resumo {
     background-color: #222;
@@ -96,8 +89,6 @@ body {
 .total strong {
     color: #E50914;
 }
-
-/* FORMAS DE PAGAMENTO */
 
 .titulo-forma {
     margin-bottom: 18px;
@@ -138,8 +129,6 @@ body {
     color: #aaa;
 }
 
-/* BOTÕES */
-
 #confirmar-pagamento {
     width: 100%;
     padding: 17px;
@@ -174,8 +163,6 @@ body {
     border-color: #E50914;
 }
 
-/* MENSAGENS */
-
 #mensagem {
     margin-top: 15px;
     font-weight: bold;
@@ -195,8 +182,6 @@ body {
     text-align: center;
     margin-top: 25px;
 }
-
-/* RESPONSIVIDADE */
 
 @media (max-width: 600px) {
 
