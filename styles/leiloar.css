@@ -1,0 +1,419 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: white;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cabecalho {
+    height: 100px;
+    background-color: #781919;
+    border-bottom: 2px solid #E50914;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 30px;
+}
+
+.logo h1 {
+    font-size: 30px;
+    color: white;
+}
+
+.logo span {
+    letter-spacing: 5px;
+    font-size: 12px;
+    color: white;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+
+nav a:hover {
+    color: #E50914;
+}
+
+.minha-conta {
+    color: #E50914;
+    text-decoration: none;
+    border: 1px solid #E50914;
+    padding: 12px 20px;
+    border-radius: 10px;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+    padding: 30px 4%;
+}
+
+.galeria {
+    width: 50%;
+}
+
+.foto-principal {
+    width: 100%;
+    height: 350px;
+    background-color: #1A1A1A;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.foto-principal img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.miniaturas {
+    display: flex;
+    gap: 15px;
+    margin-top: 12px;
+}
+
+.miniaturas img {
+    width: 25%;
+    height: 85px;
+    object-fit: cover;
+    background-color: #1A1A1A;
+    border: 2px solid #5c5a5a;
+    border-radius: 8px;
+}
+
+.detalhes {
+    width: 50%;
+    display: flex;
+    gap: 25px;
+}
+
+.informacao-carro {
+    width: 50%;
+}
+
+.ao-vivo {
+    display: inline-block;
+    background-color: #A90009;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.informacao-carro h2 {
+    font-size: 29px;
+    margin: 20px 0 15px;
+    color: black;
+}
+
+.informacao-carro p {
+    color: #333333;
+    line-height: 1.6;
+}
+
+.datas {
+    border-top: 1px solid #444;
+    margin-top: 25px;
+    padding-top: 20px;
+}
+
+.datas p {
+    margin-bottom: 15px;
+    color: #333333;
+}
+
+
+/* ÁREA DE LANCES */
+
+.area-lance {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.cronometro {
+    display: flex;
+    gap: 10px;
+}
+
+.cronometro div {
+    width: 25%;
+    background-color: #202020;
+    border: 1px solid #444;
+    padding: 12px 5px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.cronometro h2 {
+    font-size: 25px;
+    color: white;
+}
+
+.cronometro span {
+    font-size: 13px;
+    color: white;
+}
+
+.valor-atual {
+    background-color: #781919;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin-top: 10px;
+    color: white;
+}
+
+.valor-atual p {
+    font-size: 16px;
+}
+
+.valor-atual h2 {
+    font-size: 32px;
+    color: white;
+    margin: 10px 0;
+}
+
+.valor-atual span {
+    color: #FF3030;
+    font-size: 14px;
+}
+
+.area-lance label {
+    font-weight: bold;
+}
+
+.area-lance input {
+    width: 100%;
+    padding: 17px;
+    box-sizing: border-box;
+    background-color: #202020;
+    border: 1px solid #555;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+}
+
+.area-lance button {
+    padding: 17px;
+    background-color: #E50914;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.area-lance button:hover {
+    background-color: #B8000A;
+}
+
+.area-lance small {
+    color: #999;
+}
+
+.informacoes {
+    display: flex;
+    gap: 20px;
+    padding: 0 4% 35px;
+}
+
+.painel {
+    width: 33%;
+    background-color: #151515;
+    border: 1px solid #444;
+    border-radius: 10px;
+    padding: 20px;
+    color: white;
+}
+
+.painel h2 {
+    font-size: 19px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.linha {
+    display: flex;
+    gap: 10px;
+    margin: 12px 0;
+    font-size: 14px;
+}
+
+.linha span {
+    color: #AAA;
+}
+
+.descricao {
+    color: #DDD;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.historico {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+    font-size: 13px;
+}
+
+.historico strong {
+    color: white;
+    font-size: 14px;
+}
+
+.historico span {
+    color: #AAA;
+}
+
+.historico p {
+    color: white;
+}
+
+.rodape {
+    border-top: 1px solid #444;
+    background-color: #080808;
+    padding: 25px 4%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    color: white;
+}
+
+.rodape div {
+    font-size: 13px;
+}
+
+.rodape h2 {
+    color: #E50914;
+    font-size: 17px;
+    max-width: 230px;
+}
+
+
+#mensagem-lance {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#mensagem-lance.erro {
+    color: #FF4040;
+    background-color: #330000;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+#mensagem-lance.sucesso {
+    color: #22C55E;
+    background-color: #003300;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+#mensagem-leilao {
+    color: #E50914;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.fundo-vitoria {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 20px;
+}
+
+.janela-vitoria {
+    background: #151515;
+    border: 2px solid #781919;
+    border-radius: 15px;
+    padding: 35px;
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    color: white;
+}
+
+.janela-vitoria h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.janela-vitoria h2 {
+    color: #E50914;
+    margin-bottom: 15px;
+}
+
+.janela-vitoria p {
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+.detalhes-vitoria {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.detalhes-vitoria span {
+    color: #999;
+    font-size: 12px;
+}
+
+.detalhes-vitoria strong {
+    margin-bottom: 10px;
+}
+
+.janela-vitoria button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+#ver-detalhes {
+    background: #781919;
+    color: white;
+}
+
+#fechar-vitoria {
+    background: transparent;
+    border: 1px solid #777;
+    color: white;
+}

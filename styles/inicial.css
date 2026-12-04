@@ -289,8 +289,13 @@ body {
     gap: 8px;
     font-size: 16px;
     font-weight: bold;
+<<<<<<< HEAD
     margin: 10px;
 }
+=======
+}
+
+>>>>>>> 9a071ea35a848edb0c4ea2492135e192e0d51c6c
 @media (max-width: 768px) {
     .categorias-grid, .produtos-grid, .recomendacoes-grid {
         grid-template-columns: 1fr;
@@ -298,15 +303,22 @@ body {
     .rodape {
         flex-direction: column;
         text-align: center;
+<<<<<<< HEAD
         
+=======
+>>>>>>> 9a071ea35a848edb0c4ea2492135e192e0d51c6c
     }
 }
 .links{
     display: flex;
     gap: 20px;
+<<<<<<< HEAD
 }
 .logo-rodape img {
    height: 95px;
    width: auto;
    object-fit: contain;
 }
+=======
+}
+>>>>>>> 9a071ea35a848edb0c4ea2492135e192e0d51c6c
