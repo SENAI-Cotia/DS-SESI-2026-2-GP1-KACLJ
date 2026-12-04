@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.topo {
+  background-color: #7c1813;
+  padding: 15px 40px;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icone-martelo {
+  width: 120px;
+}
+
+.nome-site {
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  line-height: 1.1;
+}
+
+.fundo-principal {
+  flex: 1;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), 
+                    url('../img/img-2.png');
+  background-size: cover;
+  background-position: center;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.caixa-login {
+  background-color: white;
+  width: 380px;
+  min-height: 440px;
+  padding: 45px 30px;
+  border-radius: 15px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.titulo-login {
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  color: #111111;
+  margin-bottom: 45px;
+}
+
+.campo {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.campo label {
+  display: block;
+  font-size: 12px;
+  color: #222222;
+  margin-bottom: 6px;
+}
+
+.campo input {
+  width: 100%;
+  padding: 10px 15px;
+  border: 1px solid #888888;
+  border-radius: 25px;
+  font-size: 13px;
+  outline: none;
+}
+
+.botao-entrar {
+  width: 90%;
+  display: block;
+  margin: 25px auto 0 auto;
+  background-color: #7c1813;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 25px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.botao-entrar:hover {
+  background-color: #5c110d;
+}
+
+.lembrar {
+  margin-top: 30px;
+  padding-left: 15px;
+  font-size: 13px;
+  color: #222222;
+}
+
+.lembrar label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.bolinha {
+  appearance: none;
+  width: 15px;
+  height: 15px;
+  border: 1.5px solid #444444;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.bolinha:checked {
+  background-color: #000000;
+  border-color: #000000;
+}
+
+.voltar-login {
+  margin-top: 12px;
+  padding-left: 15px;
+}
+
+.link-azul {
+  display: inline-block;
+  font-size: 13px;
+  color: #4b7bb5;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.link-azul:hover {
+  color: #355b8a;
+  text-decoration: underline;
+  transform: translateX(-3px);
+}

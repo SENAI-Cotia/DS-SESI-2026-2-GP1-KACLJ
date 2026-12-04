@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - KACLJ Leilões</title>
+    <link rel="stylesheet" href="../styles/codigo.css">
+</head>
+<body>
+
+    <header class="topo">
+        <div class="marca">
+            <img src="../img/img-1.png" alt="Logo KACLJ Leilões" class="icone-martelo">
+            <span class="nome-site">KACLJ<br>Leilões</span>
+        </div>
+    </header>
+
+    <main class="fundo-principal">
+        <div class="caixa-login">
+            <h1 class="titulo-login">Digite o Código Recebido</h1>
+
+            <form action="nova-senha.html" method="GET">
+                <div class="campo">
+                    <label for="codigo">Código</label>
+                    <input type="text" id="codigo" name="codigo" placeholder="Digite o código recebido" required>
+                </div>
+
+                <button type="submit" class="botao-entrar">Entrar</button>
+
+                <div class="voltar-login">
+                    <a href="login.html" class="link-azul">← Voltar para login</a>
+                </div>
+            </form>
+        </div>
+    </main>
+
+</body>
+</html>
