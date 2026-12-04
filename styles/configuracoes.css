@@ -13,8 +13,8 @@ body {
 header {
     background-color: #842b28;
     color: white;
-    width: 220px;
-    height: 100vh;
+    width: 217px;
+    height: 115vh;
     padding: 20px;
     float: left;
 }
@@ -216,3 +216,9 @@ button:hover {
     gap: 8px;
     margin-top: 20px;
 }
+
+.menu a{
+    background-color: #842b28;
+    color: #ffffff;
+}
+

@@ -114,3 +114,8 @@ button {
 button:hover {
     background-color: #5c1717;
 }
+
+.menu a{
+    background-color: #842b28;
+    color: #ffffff;
+}
