@@ -31,7 +31,7 @@ body {
 }
 
 .icone-martelo {
-    height: 44px;
+    height: 90px;
     width: auto;
 }
 
@@ -41,7 +41,6 @@ body {
     line-height: 1.15;
     letter-spacing: 0.5px;
 }
-
 
 .fundo-principal {
     flex: 1;
@@ -85,7 +84,6 @@ body {
     padding-left: 4px;
 }
 
-/* Espaçamento ajustado entre o 1º e o 2º campo */
 .campo input {
     width: 100%;
     padding: 14px 18px;
