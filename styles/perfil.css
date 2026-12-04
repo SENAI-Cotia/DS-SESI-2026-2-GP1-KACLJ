@@ -1,0 +1,245 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  font-family: Arial, sans-serif;
+  background: white;
+  color: #222;
+}
+
+.menu-lateral {
+  width: 200px;
+  min-height: 100vh;
+  background: #801c19;
+  color: white;
+  padding: 30px 10px;
+  flex-shrink: 0;
+}
+
+.menu-lateral h2 {
+  margin-bottom: 45px;
+  font-size: 20px;
+}
+
+.links-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.links-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.links-menu .ativo {
+  background: white;
+  color: #801c19;
+  font-weight: bold;
+}
+
+.conteudo-principal {
+  flex: 1;
+  min-width: 0;
+  padding: 25px;
+}
+
+.cabecalho-perfil {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.usuario {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.usuario img {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  border: 2px solid #801c19;
+  object-fit: cover;
+}
+
+.usuario h2 {
+  color: #801c19;
+  font-size: 18px;
+}
+
+.usuario p {
+  color: #801c19;
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+.situacao {
+  color: #00bd58;
+  font-size: 12px;
+}
+
+.resumo {
+  border: 2px solid #e3e3e3;
+  border-radius: 5px;
+  padding: 15px;
+  margin-bottom: 55px;
+}
+
+.resumo h3 {
+  font-size: 11px;
+  margin-bottom: 15px;
+}
+
+.itens-resumo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.itens-resumo > div {
+  text-align: center;
+  padding: 10px;
+  border-right: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.itens-resumo > div:last-child {
+  border-right: none;
+}
+
+.itens-resumo h4 {
+  font-size: 10px;
+}
+
+.valor {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.itens-resumo button {
+  background: none;
+  border: none;
+  font-weight: bold;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+
+/* CARDS DOS LEILÕES */
+
+.painel {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(180px, 1.5fr);
+  gap: 15px;
+  align-items: stretch;
+}
+
+.cartao-leilao {
+  border: 1px solid #222;
+  border-radius: 6px;
+  padding: 10px;
+  text-align: center;
+  min-width: 0;
+}
+
+.cartao-leilao img {
+  width: 100%;
+  height: 90px;
+  object-fit: contain;
+  background: #f3f3f3;
+  border-radius: 7px;
+}
+
+.cartao-leilao h3 {
+  font-size: 12px;
+  margin: 7px 0;
+}
+
+.cartao-leilao .preco {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.cartao-leilao p {
+  font-size: 10px;
+  margin-top: 20px;
+  white-space: nowrap;
+}
+
+
+/* BARRA DE PROGRESSO */
+
+.progresso {
+  background: #aaa;
+  height: 5px;
+  border-radius: 10px;
+  margin-top: 8px;
+}
+
+.progresso span {
+  display: block;
+  height: 100%;
+  background: #801c19;
+  border-radius: 10px;
+}
+
+@media (max-width: 900px) {
+  .painel {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+
+  body {
+    flex-direction: column;
+  }
+
+  .menu-lateral {
+    width: 100%;
+    min-height: auto;
+    padding: 15px;
+  }
+
+  .menu-lateral h2 {
+    margin-bottom: 15px;
+  }
+
+  .links-menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .conteudo-principal {
+    padding: 15px;
+  }
+
+  .resumo {
+    margin-bottom: 25px;
+  }
+
+  .itens-resumo {
+    grid-template-columns: 1fr;
+  }
+
+  .itens-resumo > div {
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .painel {
+    grid-template-columns: 1fr;
+  }
+}
