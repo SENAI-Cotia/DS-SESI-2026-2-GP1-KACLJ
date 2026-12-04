@@ -13,8 +13,8 @@ body {
 header {
     background-color: #842b28;
     color: white;
-    width: 220px;
-    height: 127vh;
+    width: 219px;
+    height:96vh;
     padding: 20px;
     float: left;
 }
@@ -78,13 +78,9 @@ a {
 .fundo {
     background-color: #fafafa;
     color: #222;
-    padding: 10px;
+    padding: 15px;
     border: 1px solid #dddddd;
     border-radius: 10px;
-    display: inline-block;
-    vertical-align: top;
-    width: 24%;
-    margin: 10px 0.3%;
 }
 
 .fundo img {
@@ -105,42 +101,27 @@ a {
     margin-bottom: 8px;
 }
 
-
-
-main nav ul {
-    list-style: none;
-}
-
- li {
-    display: inline-block;
+button {
     background-color: #842b28;
     color: white;
-    padding: 12px;
-    margin: 5px;
+    padding: 10px;
+    border: none;
     border-radius: 8px;
-}
-
-.acompanhar, .cancelar {
-    width: 40%;
-    padding: 12px;
-    margin-bottom: 8px;
-    border-radius: 10px;
+    margin-top: 10px;
     cursor: pointer;
 }
 
-.acompanhar {
+button:hover {
+    background-color: #5c1717;
+}
+.ativos {
+   background-color: #842b28;
+    color: #ffffff;
+ 
+ }
+
+
+.menu a{
     background-color: #842b28;
-    color: white;
-    border: 1px solid #222;
-}
-
-.cancelar {
-    background-color: #e2bdbd;
-    color: white;
-    border: 1px solid #222;
-}
-
-.fundo-botoes {
-    display: flex;
-    flex-direction: row;
+    color: #ffffff;
 }

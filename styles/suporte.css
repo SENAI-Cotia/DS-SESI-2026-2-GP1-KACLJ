@@ -14,7 +14,7 @@ header {
     background-color: #842b28;
     color: white;
     width: 220px;
-    height: 115vh;
+    height: 127vh;
     padding: 20px;
     float: left;
 }
@@ -28,7 +28,7 @@ header ul {
 }
 
 header li {
-    padding: 12px;
+      padding: 15px 5px;
     margin-bottom: 10px;
 }
 
@@ -108,4 +108,10 @@ textarea {
 
 button:hover {
     background-color: #5c1717;
+}
+
+.menu a{
+    background-color: #842b28;
+    color: #ffffff;
+    text-decoration: none;
 }
