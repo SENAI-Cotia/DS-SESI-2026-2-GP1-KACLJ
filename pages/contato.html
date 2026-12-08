@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - KACLJ Leilões</title>
+    <link rel="stylesheet" href="../styles/contatos.css">
+</head>
+<body>
+
+    <header class="topo">
+        <div class="logo">
+            <a href="index.html">
+                <img src="../img/LOGO (4).png" alt="KACLJ Leilões">
+            </a>
+        </div>
+        <nav class="menu">
+            <a href="#">Início</a>
+            <a href="#">Leilões</a>
+            <a href="#">Sobre Nós</a>
+            <a href="contato.html" class="ativo">Contato</a>
+        </nav>
+        <a href="#" class="btn-conta">Minha Conta</a>
+    </header>
+
+    <main class="principal">
+        <div class="titulo-pagina">
+            <h1>Fale Conosco</h1>
+            <p>Tire suas dúvidas sobre lances, lotes, editais ou cadastro.</p>
+        </div>
+
+        <div class="conteudo-contato">
+            <section class="caixa-formulario">
+                <h2>Envie sua mensagem</h2>
+                <form action="#" method="POST">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+                    <label for="telefone">Telefone / WhatsApp</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" required>
+
+                    <label for="assunto">Assunto</label>
+                    <select id="assunto" name="assunto" required>
+                        <option value="">Selecione uma opção</option>
+                        <option value="cadastro">Dúvidas sobre Cadastro</option>
+                        <option value="lote">Informações de Lote</option>
+                        <option value="edital">Edital e Documentação</option>
+                        <option value="pagamento">Pagamento e Arremate</option>
+                    </select>
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua dúvida aqui..." required></textarea>
+
+                    <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                </form>
+            </section>
+
+            <aside class="coluna-lateral">
+                <div class="caixa-info">
+                    <h3>Canais de Atendimento</h3>
+                    <p><strong>Telefone:</strong> (11) 3000-0000</p>
+                    <p><strong>WhatsApp:</strong> (11) 99000-0000</p>
+                    <p><strong>E-mail:</strong> contato@kacljleiloes.com.br</p>
+                    <p><strong>Horário:</strong> Seg a Sex, das 08h às 18h</p>
+                </div>
+
+                <div class="caixa-info">
+                    <h3>Endereço</h3>
+                    <p>Av. Exemplo Principal, 1500 - Centro</p>
+                    <p>São Paulo - SP</p>
+                    <p class="junta">Leiloeiro Oficial - JUCESP nº 000</p>
+                </div>
+
+                <div class="aviso-seguranca">
+                    <h3>Atenção contra golpes</h3>
+                    <p>Nunca enviamos boletos ou chaves Pix por WhatsApp fora do sistema oficial.</p>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <p>&copy; 2026 KACLJ Leilões - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>

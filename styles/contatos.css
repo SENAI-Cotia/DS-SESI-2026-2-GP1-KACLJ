@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+    color: #222222;
+}
+
+.topo {
+    background-color: #7b1818;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.logo img {
+    width: 130px;
+    height: auto;
+    display: block;
+}
+
+.menu {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-size: 16px;
+}
+
+.menu a:hover,
+.menu a.ativo {
+    color: #e89b9b;
+    text-decoration: underline;
+}
+
+.btn-conta {
+    color: #ef2323;
+    border: 1.5px solid #ef2323;
+    background-color: rgba(255, 255, 255, 0.04);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.principal {
+    width: 85%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.titulo-pagina {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.titulo-pagina h1 {
+    color: #7b1818;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.titulo-pagina p {
+    color: #555555;
+    font-size: 16px;
+}
+
+.conteudo-contato {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.caixa-formulario {
+    width: 63%;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    border-top: 5px solid #7b1818;
+}
+
+.caixa-formulario h2 {
+    color: #7b1818;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input, select, textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.btn-enviar {
+    background-color: #7b1818;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-enviar:hover {
+    background-color: #591010;
+}
+
+.coluna-lateral {
+    width: 34%;
+}
+
+.caixa-info {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    border-top: 5px solid #7b1818;
+    margin-bottom: 20px;
+}
+
+.caixa-info h3 {
+    color: #7b1818;
+    margin-bottom: 12px;
+}
+
+.caixa-info p {
+    color: #444444;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.junta {
+    color: #7b1818;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.aviso-seguranca {
+    background-color: #ffe6e6;
+    border-left: 5px solid #7b1818;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.aviso-seguranca h3 {
+    color: #7b1818;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.aviso-seguranca p {
+    font-size: 14px;
+    color: #222222;
+}
+
+.rodape {
+    background-color: #7b1818;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 14px;
+}
