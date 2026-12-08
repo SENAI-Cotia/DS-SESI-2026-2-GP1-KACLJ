@@ -1,224 +1,227 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    background-color: #eeeeee;
-    color: #222;
+  display: flex;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f5f7;
+  color: #222;
 }
 
-header {
-    background-color: #842b28;
-    color: white;
-    width: 217px;
-    height: 115vh;
-    padding: 20px;
-    float: left;
+.menu-lateral {
+  width: 200px;
+  min-height: 100vh;
+  background: #801c19;
+  color: white;
+  padding: 30px 10px;
+  flex-shrink: 0;
 }
 
-header h1 {
-    margin-bottom: 35px;
+.logo img {
+  width: 180px;
+  height: auto;
+  display: block;
 }
 
-nav ul {
-    list-style: none;
+.links-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
 }
 
-nav li {
-    padding: 15px 5px;
-    margin-bottom: 10px;
+.links-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  padding: 10px;
+  border-radius: 4px;
 }
 
-main {
-    margin-left: 220px;
-    padding: 25px;
+.links-menu .ativo {
+  background: white;
+  color: #801c19;
+  font-weight: bold;
 }
 
-section {
-    background-color: white;
-    padding: 20px;
-    margin-bottom: 20px;
-    border-radius: 8px;
+
+.conteudo-principal {
+  flex: 1;
+  min-width: 0;
+  padding: 30px 35px;
 }
 
-section h2 {
-    margin-bottom: 15px;
+
+.cabecalho-perfil {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 20px 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
 }
 
-section div {
-    display: inline-block;
-    background-color: #fafafa;
-    padding: 15px;
-    margin: 8px;
-    border: 1px solid #dddddd;
-    border-radius: 8px;
+.usuario {
+  display: flex;
+  align-items: center;
+  gap: 18px;
 }
 
-section img {
-    width: 100px;
-    height: 70px;
-    object-fit: cover;
-    display: block;
-    margin-bottom: 10px;
+.usuario img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 3px solid #801c19;
+  padding: 2px;
+  background: white;
+  object-fit: cover;
 }
 
-section p {
-    margin-top: 8px;
-    font-size: 14px;
+.usuario h2 {
+  color: #801c19;
+  font-size: 20px;
 }
 
-a {
-    color: #842b28;
-    text-decoration: none;
+.usuario p {
+  color: #666;
+  font-size: 13px;
+  margin-top: 4px;
 }
 
-.fundo {
-    background-color: #fafafa;
-    color: #222;
-    padding: 15px;
-    border: 1px solid #dddddd;
-    border-radius: 10px;
+.situacao {
+  background: rgba(0, 189, 88, 0.12);
+  color: #009e49;
+  border: 1px solid rgba(0, 189, 88, 0.3);
+  font-weight: bold;
+  font-size: 12px;
+  padding: 8px 16px;
+  border-radius: 20px;
 }
 
-.fundo img {
-    width: 100%;
-    height: 165px;
-    background-color: #741310;
-    border-radius: 10px;
-    object-fit: contain;
-    margin-bottom: 10px;
+
+.opcoes-config {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
 }
 
-.fundo h3 {
-    color: #842b28;
-    margin-bottom: 10px;
+.card-opcao, .bloco-info {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
-.fundo p {
-    margin-bottom: 8px;
+.card-opcao h2, .bloco-info h2 {
+  color: #801c19;
+  font-size: 16px;
+  margin-bottom: 10px;
 }
 
-button {
-    background-color: #842b28;
-    color: white;
-    padding: 10px;
-    border: none;
-    border-radius: 8px;
-    margin-top: 10px;
-    cursor: pointer;
+.card-opcao p, .bloco-info p {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 12px;
+  line-height: 1.4;
 }
 
-button:hover {
-    background-color: #5c1717;
+
+.grade-inferior {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
 }
 
-section h2 {
-    color: #842b28;
-    margin-bottom: 15px;
+.bloco-info {
+  justify-content: flex-start;
 }
 
-section h3 {
-    color: #842b28;
-    margin-bottom: 10px;
+/* FORMULÁRIO */
+form {
+  display: flex;
+  flex-direction: column;
 }
 
-section p {
-    font-size: 14px;
-    margin-bottom: 10px;
-}
-
-section img {
-    width: 100px;
-    height: 80px;
-    border-radius: 50%;
-}
-
-section div {
-    display: inline-block;
-    background-color: #fafafa;
-    width: 30%;
-    padding: 15px;
-    margin: 8px;
-    border: 1px solid #dddddd;
-    border-radius: 8px;
-}
-
-button {
-    background-color: #842b28;
-    color: white;
-    padding: 10px;
-    border: none;
-    border-radius: 8px;
-    margin-top: 10px;
+form label {
+  font-size: 12px;
+  font-weight: bold;
+  color: #444;
+  margin-top: 10px;
 }
 
 input {
-    padding: 10px;
-    width: 100%;
-    border: 1px solid #cccccc;
-    border-radius: 5px;
-    margin-top: 5px;
+  padding: 10px;
+  width: 100%;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  margin-top: 5px;
+  font-size: 13px;
 }
 
-textarea {
-    width: 100%;
-    height: 80px;
-    padding: 10px;
-    border: 1px solid #cccccc;
-    border-radius: 5px;
-    margin-top: 5px;
+input:focus {
+  outline: none;
+  border-color: #801c19;
+}
+
+button {
+  background-color: #801c19;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 15px;
+  cursor: pointer;
 }
 
 button:hover {
-    background-color: #5c1717;
+  background-color: #5c1717;
 }
 
-.conteudo {
-    display: flex;
-    gap: 8px;
-    margin-top: 20px;
+/* RESPONSIVIDADE */
+@media (max-width: 900px) {
+  .opcoes-config, .grade-inferior {
+    grid-template-columns: 1fr;
+  }
 }
 
-.atividades, .contato {
-    display: inline-block;
-    background-color: #fafafa;
-    width: 30%;
+@media (max-width: 600px) {
+  body {
+    flex-direction: column;
+  }
+
+  .menu-lateral {
+    width: 100%;
+    min-height: auto;
     padding: 15px;
-    margin: 8px;
-    border: 1px solid #dddddd;
-    border-radius: 8px;
-}
+  }
 
-.atividades h2, .contato h2 {
-    color: #842b28;
-    margin-bottom: 15px;
-}
+  .links-menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
 
-.atividades p, .contato p {
-    margin-bottom: 10px;
-    font-size: 14px;
-}
+  .conteudo-principal {
+    padding: 15px;
+  }
 
-.atividades a {
-    display: block;
-    color: #842b28;
-    text-decoration: none;
-    font-weight: bold;
-    margin-top: 15px;
-}
+  .cabecalho-perfil {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
 
-.contato {
-    margin-top: 10px;
-    display: flex;
-    gap: 8px;
-    margin-top: 20px;
+  .usuario {
+    flex-direction: column;
+  }
 }
-
-.menu a{
-    background-color: #842b28;
-    color: #ffffff;
-}
-

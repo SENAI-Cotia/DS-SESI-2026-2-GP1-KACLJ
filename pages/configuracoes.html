@@ -2,116 +2,101 @@
 <html lang="pt-br">
 
 <head>
-    <meta charset="UTF-8">
-    <title>Configurações</title>
-    <link rel="stylesheet" href="../styles/configuracoes.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Configurações - KACLJ Leilões</title>
+  <link rel="stylesheet" href="../styles/configuracoes.css">
 </head>
 
 <body>
 
-    <header>
 
+  <div class="menu-lateral">
+    <div class="logo">
+      <img src="../img/LOGO (4).png" alt="KACLJ Leilões">
+    </div>
+    <div class="links-menu">
+      <a href="perfil.html">Visão Geral</a>
+      <a class="ativo" href="#">Configurações</a>
+      <a href="lances.html">Lances</a>
+      <a href="favorito.html">Favoritos</a>
+      <a href="suporte.html">Suporte</a>
+      <a href="sair.html">Sair da Conta</a>
+    </div>
+  </div>
 
+  <main class="conteudo-principal">
 
-        <nav class="menu">
-            <ul>
-                <li>
-                    <a href="lances.html" class="active">Lances</a>
-                </li>
-                <li>
-                    <a href="favorito.html">Favoritos</a>
-                </li>
-                <li>
-                    <a href="suporte.html">Suportes</a>
-                </li>
-                <li>
-                    <a href="configuracoes.html">Configurações</a>
-                </li>
-            </ul>
-        </nav>
+    <section class="cabecalho-perfil">
+      <div class="usuario">
+        <img src="../img/carlosluis.jpg" alt="Foto de perfil">
+        <div>
+          <h2>Carlos Silva</h2>
+          <p>Membro desde 2024</p>
+        </div>
+      </div>
+      <span class="situacao">CONTA ATIVA</span>
+    </section>
 
-    </header>
+    <!-- OPÇÕES RÁPIDAS -->
+    <section class="opcoes-config">
+      <div class="card-opcao">
+        <h2>Notificações</h2>
+        <p>Controle os alertas de lances e leilões que você recebe.</p>
+        <button type="button">Gerenciar notificações</button>
+      </div>
 
-    <main>
+      <div class="card-opcao">
+        <h2>Privacidade</h2>
+        <p>Gerencie a segurança e a verificação da sua conta.</p>
+        <button type="button">Configurar privacidade</button>
+      </div>
 
-        <section>
+      <div class="card-opcao">
+        <h2>Formas de pagamento</h2>
+        <p>Gerencie seus cartões e contas para depósitos.</p>
+        <button type="button">Ver pagamentos</button>
+      </div>
+    </section>
 
-            <img src="../img/pessoa.1.png" alt="Foto de perfil">
+    
+    <section class="grade-inferior">
 
-            <h2>Carlos Silva</h2>
-            <p>Membro desde 2024</p>
-            <p>Conta Ativa</p>
+      <div class="bloco-info">
+        <h2>Alterar senha</h2>
+        <form>
+          <label>E-mail:</label>
+          <input type="email" placeholder="Digite seu e-mail">
 
-        </section>
+          <label>Senha atual:</label>
+          <input type="password" placeholder="Digite sua senha anterior">
 
+          <label>Nova senha:</label>
+          <input type="password" placeholder="Confirme sua nova senha">
 
-        <section>
-            <div>
-                <h2>Notificações</h2>
-                <p>Controle o que você recebe.</p>
-                <button>Gerenciar notificações</button>
-            </div>
+          <button type="submit">Salvar nova senha</button>
+        </form>
+      </div>
 
-            <div>
-                <h2>Privacidade</h2>
-                <p>Gerencie a segurança da sua conta.</p>
-                <button>Configurar privacidade</button>
-            </div>
+      <div class="bloco-info">
+        <h2>Meu contato</h2>
+        <p><strong>Nome:</strong> Carlos Silva</p>
+        <p><strong>E-mail:</strong> carlos@email.com</p>
+        <p><strong>Telefone:</strong> (11) 98765-4321</p>
+        <p><strong>Endereço:</strong> São Paulo - SP</p>
+      </div>
 
-            <div>
-                <h2>Formas de pagamento</h2>
-                <p>Gerencie seus métodos de pagamento.</p>
-                <button>Ver pagamentos</button>
-            </div>
-            <h2>Alterar senha</h2>
+      <div class="bloco-info">
+        <h2>Últimas atividades</h2>
+        <p>• Adicionou aos favoritos: <strong>Cavalo QM</strong></p>
+        <p>• Atualizou dados cadastrais em <strong>15/06/2023</strong></p>
+        <p>• Realizou um depósito de <strong>R$ 500,00</strong></p>
+        <p>• Cancelou um lance no <strong>Lote #205</strong></p>
+      </div>
 
-            <form>
-                <label>E-mail:</label>
-                <input type="email" placeholder="Digite seu e-mail">
+    </section>
 
-                <br><br>
-
-                <label>Criar senha:</label>
-                <input type="password" placeholder="Digite sua senha anterior">
-
-                <br><br>
-
-                <label>Confirmar senha:</label>
-                <input type="password" placeholder="confirme sua senha">
-
-                <br><br>
-
-
-                <div>
-                    <h2> Meu contato</h2>
-                    <strong>Nome:</strong> Carlos Silva</p>
-                    <p><strong>E-mail:</strong> carlos@email.com</p>
-                    <p><strong>Telefone:</strong> (11) 98765-4321</p>
-                    <p><strong>Endereço:</strong> São Paulo - SP</p>
-
-                </div>
-
-                <div>
-                    <h2>🕒 Últimas atividades</h2>
-
-        
-                    <p><strong>Adicionou aos favoritos: Cavalo QM</strong></p>
-                    <p><strong>Atualizou seus dados cadastrais no dia 15/06/2023</strong></p>
-                    <p><strong>Realizou um pagamento de R$ 500,00</strong></p>
-                    <p><strong>Cancelou um lance no Lote: #205</strong></p>
-                    </strong></p>
-                    </div>
-
-
-
-
-
-            </form>
-
-        </section>
-
-    </main>
+  </main>
 
 </body>
-
 </html>

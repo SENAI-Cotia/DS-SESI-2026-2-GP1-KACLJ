@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #eeeeee;
+    color: #222;
+}
+
+/* --- MENU LATERAL IDÊNTICO AO PERFIL --- */
+.menu-lateral {
+    background-color: #7b2421;
+    color: white;
+    width: 220px;
+    height: 100vh;
+    padding: 20px 12px;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.menu-lateral .logo {
+    margin-bottom: 15px;
+    padding-left: 5px;
+}
+
+.menu-lateral .logo img {
+    max-width: 100%;
+    height: auto;
+}
+
+.links-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.links-menu a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    display: block;
+    transition: 0.2s;
+}
+
+.links-menu a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Estilo do botão ativo (fundo branco com texto escuro) */
+.links-menu a.ativo {
+    background-color: white;
+    color: #222;
+    font-weight: bold;
+}
+
+/* --- CONTEÚDO PRINCIPAL --- */
+main {
+    margin-left: 220px;
+    padding: 25px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    color: #7b2421;
+    margin-bottom: 10px;
+}
+
+section p {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+section img.foto-perfil {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top;
+    margin-bottom: 12px;
+}
+
+/* --- BOTÕES --- */
+button,
+.btn-primario,
+.btn-secundario {
+    display: inline-block;
+    background-color: #7b2421;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 12px;
+    margin-right: 10px;
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover,
+.btn-primario:hover {
+    background-color: #5c1717;
+}
+
+.btn-secundario {
+    background-color: #777777;
+}
+
+.btn-secundario:hover {
+    background-color: #555555;
+}
+
+/* --- MODAL (DIALOG) --- */
+dialog {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 30px;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+dialog p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+dialog button,
+dialog .btn-primario {
+    margin: 8px;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 16px;
+}
