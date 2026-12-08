@@ -5,14 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login - KACLJ Leilões</title>
-    <link rel="stylesheet" href="../styles/login.css">
+    <link rel="stylesheet" href="./styles/login.css">
 </head>
 
 <body>
 
     <header class="topo">
         <div class="marca">
-            <img src="../img/LOGO(4).png" alt="Logo KACLJ Leilões" class="icone-martelo">
+            <img src="./img/LOGO(4).png" alt="Logo KACLJ Leilões" class="icone-martelo">
         </div>
     </header>
 
@@ -22,7 +22,7 @@
             <p class="subtitulo-login">Faça login para acessar sua conta</p>
 
             <!-- ALTERADO AQUI: action e method no formulário principal -->
-            <form action="pagina-inicial.html" method="GET">
+            <form action="./pages/pagina-inicial.html" method="GET">
                 <div class="campo">
                     <label for="email">Email</label>
                     <input type="email" id="email" name="email" placeholder="seu@email.com" required>
@@ -38,14 +38,14 @@
                         <input type="checkbox" id="lembrar" name="lembrar">
                         Lembrar-me
                     </label>
-                    <a href="esqueci-senha.html" class="link-azul">Esqueceu a senha ?</a>
+                    <a href="./pages/esqueci-senha.html" class="link-azul">Esqueceu a senha ?</a>
                 </div>
 
                 <!-- LINHA EXTRA REMOVIDA DAQUI -->
                 <button type="submit" class="botao-entrar">Entrar</button>
 
                 <p class="texto-cadastro">
-                    Não tem uma conta? <a href="cadastrar-se.html" class="link-azul">Cadastre-se</a>
+                    Não tem uma conta? <a href="./pages/cadastrar-se.html" class="link-azul">Cadastre-se</a>
                 </p>
             </form>
         </div>
