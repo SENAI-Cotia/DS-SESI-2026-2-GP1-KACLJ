@@ -1,117 +1,141 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Configurações</title>
     <link rel="stylesheet" href="../styles/configuracoes.css">
 </head>
-
 <body>
 
     <header>
-
-
-
         <nav class="menu">
             <ul>
-                <li>
-                    <a href="lances.html" class="active">Lances</a>
-                </li>
-                <li>
-                    <a href="favorito.html">Favoritos</a>
-                </li>
-                <li>
-                    <a href="suporte.html">Suportes</a>
-                </li>
-                <li>
-                    <a href="configuracoes.html">Configurações</a>
-                </li>
+                <img src="../img/logo.png" alt="Logo">
+                <li><a href="lances.html">Lances</a></li>
+                <li><a href="favorito.html">Favoritos</a></li>
+                <li><a href="suporte.html">Suportes</a></li>
+                <li><a href="configuracoes.html" class="active">Configurações</a></li>
+                <li><a href="SairDaConta.html">Sair da Conta</a></li>
             </ul>
         </nav>
-
     </header>
 
-    <main>
+    <main class="conteudo">
 
-        <section>
+        <div class="topo">
+            <div>
+                <h1>Configurações</h1>
+                <p>Gerencie sua conta, preferências, segurança e pagamentos.</p>
+            </div>
+            <button type="button" class="btn-primario">Salvar alterações</button>
+        </div>
 
-            <img src="../img/pessoa.1.png" alt="Foto de perfil">
-
-            <h2>Carlos Silva</h2>
-            <p>Membro desde 2024</p>
-            <p>Conta Ativa</p>
-
+        <section class="caixa conta-box">
+            <div class="perfil">
+                <img src="../img/pessoa.1.png" alt="Foto de perfil">
+                <div>
+                    <h2>Carlos Silva</h2>
+                    <p>carlos@email.com • Membro desde 2024</p>
+                </div>
+            </div>
+            <span class="status-conta">Conta ativa</span>
         </section>
 
+        <section class="caixa">
+            <h2>Preferências do site</h2>
+            <p class="subtexto">Preferências gerais da sua conta.</p>
 
-        <section>
-            <div>
-                <h2>Notificações</h2>
-                <p>Controle o que você recebe.</p>
-                <button>Gerenciar notificações</button>
-            </div>
-
-            <div>
-                <h2>Privacidade</h2>
-                <p>Gerencie a segurança da sua conta.</p>
-                <button>Configurar privacidade</button>
-            </div>
-
-            <div>
-                <h2>Formas de pagamento</h2>
-                <p>Gerencie seus métodos de pagamento.</p>
-                <button>Ver pagamentos</button>
-            </div>
-            <h2>Alterar senha</h2>
-
-            <form>
-                <label>E-mail:</label>
-                <input type="email" placeholder="Digite seu e-mail">
-
-                <br><br>
-
-                <label>Criar senha:</label>
-                <input type="password" placeholder="Digite sua senha anterior">
-
-                <br><br>
-
-                <label>Confirmar senha:</label>
-                <input type="password" placeholder="confirme sua senha">
-
-                <br><br>
-
-
+            <div class="opcao">
                 <div>
-                    <h2> Meu contato</h2>
-                    <strong>Nome:</strong> Carlos Silva</p>
-                    <p><strong>E-mail:</strong> carlos@email.com</p>
-                    <p><strong>Telefone:</strong> (11) 98765-4321</p>
-                    <p><strong>Endereço:</strong> São Paulo - SP</p>
+                    <strong>Notificações de lances e lotes</strong>
+                    <p>Avisos quando superarem seu lance ou entrarem novos lotes.</p>
+                </div>
+                <span class="estado ativo">Ativado</span>
+            </div>
 
+            <div class="opcao">
+                <div>
+                    <strong>Privacidade do perfil</strong>
+                    <p>Esconder dados de contato de outros usuários.</p>
+                </div>
+                <span class="estado ativo">Ativado</span>
+            </div>
+
+            <div class="opcao">
+                <div>
+                    <strong>Confirmação extra em pagamentos</strong>
+                    <p>Pedir confirmação antes de concluir pagamentos.</p>
+                </div>
+                <span class="estado desativado">Desativado</span>
+            </div>
+
+            <div class="atalhos">
+                <span class="btn-secundario">Gerenciar notificações</span>
+                <span class="btn-secundario">Configurar privacidade</span>
+                <span class="btn-secundario">Ver pagamentos</span>
+            </div>
+        </section>
+
+        <section class="caixa">
+            <h2>Segurança e senha</h2>
+            <p class="subtexto">Campos visuais para troca de senha.</p>
+
+            <form class="form-grid">
+                <div class="campo">
+                    <label for="email">E-mail da conta</label>
+                    <input type="email" id="email" value="carlos@email.com">
                 </div>
 
-                <div>
-                    <h2>🕒 Últimas atividades</h2>
+                <div class="campo">
+                    <label for="senhaAtual">Senha atual</label>
+                    <input type="password" id="senhaAtual" placeholder="Digite sua senha atual">
+                </div>
 
-        
-                    <p><strong>Adicionou aos favoritos: Cavalo QM</strong></p>
-                    <p><strong>Atualizou seus dados cadastrais no dia 15/06/2023</strong></p>
-                    <p><strong>Realizou um pagamento de R$ 500,00</strong></p>
-                    <p><strong>Cancelou um lance no Lote: #205</strong></p>
-                    </strong></p>
-                    </div>
+                <div class="campo">
+                    <label for="novaSenha">Nova senha</label>
+                    <input type="password" id="novaSenha" placeholder="Digite a nova senha">
+                </div>
 
+                <div class="campo">
+                    <label for="confirmarSenha">Confirmar nova senha</label>
+                    <input type="password" id="confirmarSenha" placeholder="Repita a nova senha">
+                </div>
 
-
-
-
+                <div class="campo-envio">
+                    <button type="button" class="btn-primario">Alterar senha</button>
+                </div>
             </form>
+        </section>
+
+        <section class="grid-baixo">
+
+            <div class="caixa">
+                <h2>Contato do usuário</h2>
+                <p class="subtexto">Informações principais cadastradas.</p>
+
+                <div class="dado"><span>Nome</span><strong>Carlos Silva</strong></div>
+                <div class="dado"><span>E-mail</span><strong>carlos@email.com</strong></div>
+                <div class="dado"><span>Telefone</span><strong>(11) 98765-4321</strong></div>
+                <div class="dado"><span>Endereço</span><strong>São Paulo - SP</strong></div>
+            </div>
+
+            <div class="caixa">
+                <h2>Últimas atividades</h2>
+                <p class="subtexto">Ações mais recentes no site.</p>
+
+                <ul class="atividades">
+                    <li><span>Adicionou aos favoritos: <strong>Cavalo QM</strong></span><small>Hoje</small></li>
+                    <li><span>Pagamento realizado: <strong>R$ 500,00</strong></span><small>Recente</small></li>
+                    <li><span>Cancelou lance no Lote: <strong>#205</strong></span><small>Histórico</small></li>
+                    <li><span>Atualizou dados cadastrais</span><small>15/06/2023</small></li>
+                </ul>
+            </div>
 
         </section>
 
     </main>
 
 </body>
-
 </html>

@@ -115,3 +115,13 @@ button:hover {
     color: #ffffff;
     text-decoration: none;
 }
+.menu a.active {
+    border-bottom: 3px solid #ffffff !important;
+    padding-bottom: 5px;
+}
+.menu img {
+    width: 160px;           
+    height: auto;          
+    display: block;        
+    margin-bottom: 30px;   
+}
