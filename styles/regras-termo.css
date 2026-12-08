@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #1f1f1f;
+}
+
+.topo {
+    background-color: #6b1a14;
+    padding: 14px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ffffff;
+}
+
+.icone-martelo {
+    height: 90px;
+    width: auto;
+}
+
+.nome-site {
+    font-family: Georgia, serif;
+    font-size: 1.35rem;
+    line-height: 1.1;
+}
+
+.fundo-principal {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 48px 20px;
+    background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.35)),
+                url('../img/img-2.png') center/cover no-repeat;
+}
+
+.caixa-termos {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 720px;
+    padding: 40px 44px;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+.titulo-login {
+    font-size: 1.7rem;
+    font-weight: 500;
+    color: #111111;
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.subtitulo-login {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #111111;
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.secao-regra {
+    margin-bottom: 20px;
+}
+
+.secao-regra h2 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #6b1a14;
+    margin-bottom: 6px;
+}
+
+.secao-regra p {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: #222222;
+}
+
+.secao-regra ul {
+    padding-left: 18px;
+}
+
+.secao-regra li {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: #222222;
+    margin-bottom: 5px;
+}
+
+.botao-entrar {
+    display: block;
+    width: 100%;
+    padding: 11px;
+    margin-top: 28px;
+    background-color: #6b1a14;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.botao-entrar:hover {
+    background-color: #52130e;
+}
+
+.rodape {
+    background-color: #6b1a14;
+    color: #ffffff;
+    padding: 28px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 32px;
+    flex-wrap: wrap;
+}
+
+.rodape-sobre {
+    max-width: 310px;
+    font-size: 0.82rem;
+    line-height: 1.45;
+}
+
+.rodape-contato h3 {
+    font-size: 0.88rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.rodape-info ul {
+    list-style: none;
+}
+
+.rodape-info li {
+    margin-bottom: 10px;
+}
+
+.rodape-info a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.rodape-info a:hover {
+    text-decoration: underline;
+}
+
+.rodape-contato p {
+    font-size: 0.82rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.rodape-contato a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.rodape-contato .direitos {
+    margin-top: 12px;
+    margin-bottom: 0;
+}

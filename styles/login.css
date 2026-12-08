@@ -16,6 +16,7 @@ body {
     background-color: #6b1a14;
     padding: 14px 40px;
     display: flex;
+    justify-content: center;
     align-items: center;
     border-bottom: 16px solid #6b1a14;
 }
@@ -28,7 +29,7 @@ body {
 }
 
 .icone-martelo {
-    height: 48px;
+    height: 90px;
     width: auto;
 }
 
