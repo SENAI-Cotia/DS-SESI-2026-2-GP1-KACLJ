@@ -12,9 +12,7 @@
 
     <header class="topo">
         <div class="marca">
-
             <img src="../img/LOGO(4).png" alt="Logo KACLJ Leilões" class="icone-martelo">
-
         </div>
     </header>
 
@@ -23,7 +21,8 @@
             <h1 class="titulo-login">Seja Bem-vindo</h1>
             <p class="subtitulo-login">Faça login para acessar sua conta</p>
 
-            <form action="#" method="POST">
+            <!-- ALTERADO AQUI: action e method no formulário principal -->
+            <form action="pagina-inicial.html" method="GET">
                 <div class="campo">
                     <label for="email">Email</label>
                     <input type="email" id="email" name="email" placeholder="seu@email.com" required>
@@ -42,6 +41,7 @@
                     <a href="esqueci-senha.html" class="link-azul">Esqueceu a senha ?</a>
                 </div>
 
+                <!-- LINHA EXTRA REMOVIDA DAQUI -->
                 <button type="submit" class="botao-entrar">Entrar</button>
 
                 <p class="texto-cadastro">
@@ -59,9 +59,8 @@
 
         <div class="rodape-info">
             <ul>
-                <li><a href="#">Termos de uso</a></li>
-                <li><a href="#">Regulamento</a></li>
-                <li><a href="#">LGPD</a></li>
+                <li><a href="regras-termo.html">Termos de uso</a></li>
+                
             </ul>
         </div>
 

@@ -172,4 +172,4 @@ botaoLance.addEventListener("click", function () {
     // Abre o pagamento
     window.location.href = "pagamento.html";
 
-});
+})

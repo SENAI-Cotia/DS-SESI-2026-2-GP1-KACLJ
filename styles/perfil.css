@@ -6,10 +6,11 @@
 
 body {
   display: flex;
-  font-family: Arial, sans-serif;
-  background: white;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: #f4f5f7;
   color: #222;
 }
+
 
 .menu-lateral {
   width: 200px;
@@ -21,9 +22,9 @@ body {
 }
 
 .logo img {
-    width: 180px;
-    height: auto;
-    display: block;
+  width: 180px;
+  height: auto;
+  display: block;
 }
 
 .links-menu {
@@ -46,59 +47,81 @@ body {
   font-weight: bold;
 }
 
+/* ÁREA PRINCIPAL */
 .conteudo-principal {
   flex: 1;
   min-width: 0;
-  padding: 25px;
+  padding: 30px 35px;
 }
+
 
 .cabecalho-perfil {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  background: white;
+  padding: 20px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
   margin-bottom: 25px;
 }
 
 .usuario {
   display: flex;
   align-items: center;
-  gap: 15px;
+  gap: 18px;
 }
 
 .usuario img {
-  width: 65px;
-  height: 65px;
+  width: 70px;
+  height: 70px;
   border-radius: 50%;
-  border: 2px solid #801c19;
+  border: 3px solid #801c19;
+  padding: 2px;
+  background: white;
   object-fit: cover;
 }
 
 .usuario h2 {
   color: #801c19;
-  font-size: 18px;
+  font-size: 20px;
+  letter-spacing: -0.3px;
 }
 
 .usuario p {
-  color: #801c19;
-  font-size: 12px;
-  margin-top: 3px;
+  color: #666;
+  font-size: 13px;
+  margin-top: 4px;
 }
 
 .situacao {
-  color: #00bd58;
+  background: rgba(0, 189, 88, 0.12);
+  color: #009e49;
+  border: 1px solid rgba(0, 189, 88, 0.3);
+  font-weight: bold;
   font-size: 12px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
 }
 
+/* RESUMO DA CONTA */
 .resumo {
-  border: 2px solid #e3e3e3;
-  border-radius: 5px;
-  padding: 15px;
-  margin-bottom: 55px;
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 35px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
 }
 
 .resumo h3 {
-  font-size: 11px;
-  margin-bottom: 15px;
+  font-size: 12px;
+  color: #801c19;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
 }
 
 .itens-resumo {
@@ -108,10 +131,12 @@ body {
 
 .itens-resumo > div {
   text-align: center;
-  padding: 10px;
-  border-right: none;
+  padding: 15px;
+  border-right: 1px solid #eee;
   display: flex;
   flex-direction: column;
+  align-items: center;
+  justify-content: center;
   gap: 8px;
 }
 
@@ -119,73 +144,125 @@ body {
   border-right: none;
 }
 
+
 .itens-resumo h4 {
-  font-size: 10px;
+  font-size: 11px;
+  color: #777;
+  letter-spacing: 0.5px;
 }
 
 .valor {
-  font-size: 18px;
+  font-size: 22px;
   font-weight: bold;
+  color: #222;
+}
+
+.sub-valor {
+  font-size: 14px;
+  font-weight: 600;
+  color: #801c19;
 }
 
 .itens-resumo button {
-  background: none;
+  background: #801c19;
+  color: white;
   border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
   font-weight: bold;
-  font-size: 10px;
+  font-size: 11px;
+  letter-spacing: 0.5px;
   cursor: pointer;
+  margin-top: 6px;
+  box-shadow: 0 4px 10px rgba(128, 28, 25, 0.25);
+}
+
+.itens-resumo button:hover {
+  background: #631412;
 }
 
 
-/* CARDS DOS LEILÕES */
+.titulo-secao {
+  font-size: 13px;
+  color: #801c19;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
 
 .painel {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(180px, 1.5fr);
-  gap: 15px;
-  align-items: stretch;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
 }
 
 .cartao-leilao {
-  border: 1px solid #222;
-  border-radius: 6px;
-  padding: 10px;
+  position: relative;
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
   text-align: center;
-  min-width: 0;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.badge-status {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 5px 12px;
+  border-radius: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  z-index: 2;
+}
+
+.badge-status.vencendo {
+  background: #00bd58;
+  color: white;
+}
+
+.badge-status.superado {
+  background: #801c19;
+  color: white;
 }
 
 .cartao-leilao img {
   width: 100%;
-  height: 90px;
-  object-fit: contain;
+  height: 150px;
+  object-fit: cover;
   background: #f3f3f3;
-  border-radius: 7px;
+  border-radius: 8px;
 }
 
 .cartao-leilao h3 {
-  font-size: 12px;
-  margin: 7px 0;
+  font-size: 16px;
+  margin: 14px 0 6px;
+  color: #222;
 }
 
 .cartao-leilao .preco {
-  font-size: 13px;
+  font-size: 18px;
   font-weight: bold;
+  color: #801c19;
 }
 
-.cartao-leilao p {
-  font-size: 10px;
-  margin-top: 20px;
-  white-space: nowrap;
+.cartao-leilao .tempo {
+  font-size: 12px;
+  color: #666;
+  margin-top: 10px;
 }
-
 
 /* BARRA DE PROGRESSO */
-
 .progresso {
-  background: #aaa;
-  height: 5px;
+  background: #e9ecef;
+  height: 7px;
   border-radius: 10px;
-  margin-top: 8px;
+  margin-top: 14px;
+  overflow: hidden;
 }
 
 .progresso span {
@@ -195,14 +272,14 @@ body {
   border-radius: 10px;
 }
 
+/* RESPONSIVIDADE */
 @media (max-width: 900px) {
   .painel {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 600px) {
-
   body {
     flex-direction: column;
   }
@@ -211,10 +288,6 @@ body {
     width: 100%;
     min-height: auto;
     padding: 15px;
-  }
-
-  .menu-lateral h2 {
-    margin-bottom: 15px;
   }
 
   .links-menu {
@@ -227,8 +300,14 @@ body {
     padding: 15px;
   }
 
-  .resumo {
-    margin-bottom: 25px;
+  .cabecalho-perfil {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .usuario {
+    flex-direction: column;
   }
 
   .itens-resumo {
@@ -237,7 +316,8 @@ body {
 
   .itens-resumo > div {
     border-right: none;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
   }
 
   .painel {
