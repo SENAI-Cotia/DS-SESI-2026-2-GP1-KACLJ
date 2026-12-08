@@ -20,9 +20,10 @@ body {
   flex-shrink: 0;
 }
 
-.menu-lateral h2 {
-  margin-bottom: 45px;
-  font-size: 20px;
+.logo img {
+    width: 180px;
+    height: auto;
+    display: block;
 }
 
 .links-menu {

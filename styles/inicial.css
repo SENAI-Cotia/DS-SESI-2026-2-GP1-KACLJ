@@ -289,8 +289,8 @@ body {
     gap: 8px;
     font-size: 16px;
     font-weight: bold;
+    margin: 10px;
 }
-
 @media (max-width: 768px) {
     .categorias-grid, .produtos-grid, .recomendacoes-grid {
         grid-template-columns: 1fr;
@@ -298,9 +298,15 @@ body {
     .rodape {
         flex-direction: column;
         text-align: center;
+        
     }
 }
 .links{
     display: flex;
     gap: 20px;
+}
+.logo-rodape img {
+   height: 95px;
+   width: auto;
+   object-fit: contain;
 }

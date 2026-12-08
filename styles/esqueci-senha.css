@@ -16,6 +16,9 @@ body {
 .topo {
   background-color: #781919;
   padding: 15px 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .marca {
@@ -25,8 +28,8 @@ body {
 }
 
 .icone-martelo {
-  width: 120px;
- 
+    height: 90px;
+    width: auto;
 }
 
 .nome-site {
@@ -137,4 +140,3 @@ body {
 .link-azul:hover {
   text-decoration: underline;
 }
-
