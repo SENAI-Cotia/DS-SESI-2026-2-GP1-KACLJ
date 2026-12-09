@@ -115,3 +115,117 @@ button:hover {
     color: #ffffff;
     text-decoration: none;
 }
+.menu a.active {
+    border-bottom: 3px solid #ffffff !important;
+    padding-bottom: 5px;
+}
+.menu img {
+    width: 160px;           
+    height: auto;          
+    display: block;        
+    margin-bottom: 30px;   
+}
+.menu-lateral {
+    background-color: #7b2421;
+    color: white;
+    width: 220px;
+    height: 100vh;
+    padding: 20px 12px;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.menu-lateral .logo {
+    margin-bottom: 15px;
+    padding-left: 5px;
+}
+
+.menu-lateral .logo img {
+    max-width: 100%;
+    height: auto;
+}
+
+.links-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.links-menu a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    display: block;
+    transition: 0.2s;
+}
+
+.links-menu a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+
+.links-menu a.ativo {
+    background-color: white;
+    color: #222;
+    font-weight: bold;
+}
+
+main {
+    margin-left: 220px;
+    padding: 25px;
+}
+
+.cabecalho-perfil {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 20px 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.usuario {
+  all: unset;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.usuario img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 3px solid #801c19;
+  padding: 2px;
+  background: white;
+  object-fit: cover;
+}
+
+.usuario h2 {
+  color: #801c19;
+  font-size: 20px;
+}
+
+.usuario p {
+  color: #666;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.situacao {
+  background: rgba(0, 189, 88, 0.12);
+  color: #009e49;
+  border: 1px solid rgba(0, 189, 88, 0.3);
+  font-weight: bold;
+  font-size: 12px;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+.div-perfil {
+    all: unset;
+}

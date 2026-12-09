@@ -10,32 +10,42 @@
 
 <body>
 
-    <div class="menu-lateral">
 
-        <div class="logo">
-            <img src="../img/LOGO (4).png" alt="KACLJ Leilões">
+    <header>
+
+
+        <div class="menu-lateral">
+
+            <div class="logo">
+                <img src="../img/logo.png" alt="KACLJ Leilões">
+            </div>
+
+            <div class="links-menu">
+                  <a href="pagina-inicial.html" style="text-align: center;">Voltar ao menu</a>
+                <a href="perfil.html">Visão Geral</a>
+                <a href="configuracoes.html">Configurações da Conta</a>
+                <a href="favorito.html">Favoritos</a>
+                <a href="suporte.html">Suporte</a>
+                <a class="ativo" href="sair.html">Sair da Conta</a>
+            </div>
+
         </div>
 
-        <div class="links-menu">
-            <a href="pagina-inicial.html" class="btn-voltar">← Voltar ao Início</a>
-            <a href="perfil.html" class="ativo">Meu Perfil</a>
-            <a href="lances.html">Meus Lances</a>
-            <a href="favoritos.html">Favoritos</a>
-            <a href="contato.html">Suporte</a>
-        </div>
 
-
-    </div>
+    </header>
 
     <main>
 
-        <section>
-            <img src="../img/carlosluis.jpg" alt="Foto de perfil" class="foto-perfil">
-
-            <h2>Carlos Silva</h2>
-            <p>Membro desde 2024</p>
-            <p>Conta Ativa</p>
-        </section>
+       <section class="cabecalho-perfil">
+      <div class="usuario">
+        <img src="../img/carlosluis.jpg" alt="Foto de perfil">
+        <div>
+          <h2>Carlos Silva</h2>
+          <p>Membro desde 2024</p>
+        </div>
+      </div>
+      <span class="situacao">CONTA ATIVA</span>
+    </section>
 
         <section>
             <h2>Sair da Conta</h2>
@@ -46,7 +56,7 @@
 
             <dialog id="myDialog">
                 <p>Tem certeza de que deseja sair da sua conta?</p>
-                <a href="../index.html" class="btn-primario">Sim, sair</a>
+                <a href="login.html" class="btn-primario">Sim, sair</a>
                 <button id="btnFecharDialog">Não, cancelar</button>
             </dialog>
         </section>
