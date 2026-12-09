@@ -130,6 +130,12 @@ body {
     font-weight: 600;
 }
 
+.categoria-card[href="jaquetas.html"] {
+    grid-column: 1 / -1;
+    width: calc(50% - 12px);
+    justify-self: center;
+}
+
 .vitrine-secao {
     margin-bottom: 30px;
 }
@@ -294,6 +300,9 @@ body {
 @media (max-width: 768px) {
     .categorias-grid, .produtos-grid, .recomendacoes-grid {
         grid-template-columns: 1fr;
+    }
+    .categoria-card[href="jaquetas.html"] {
+        width: 100%;
     }
     .rodape {
         flex-direction: column;
