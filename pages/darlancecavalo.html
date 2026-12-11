@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cavalo Mustang - KACLJ Leilões</title>
+    <link rel="stylesheet" href="../styles/leiloar.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+
+        <div class="logo">
+            <img src="..//img/LOGO (4).png" alt="KACLJ Leilões">
+        </div>  
+
+        <nav>
+            <a href="pagina-inicial.html">Início</a>
+            <a href="sobre_nos.html">Sobre Nós</a>
+        </nav>
+
+        <a href="perfil.html" class="minha-conta">Minha Conta</a>
+
+    </header>
+
+    <main class="container">
+
+        <section class="galeria">
+
+            <div class="foto-principal">
+                <img src="../img/cavalo-1.png" alt="Cavalo Mustang">
+            </div>
+
+            <div class="miniaturas">
+                <img src="../img/mustangfrente.webp" alt="Cavalo Mustang de frente">
+                <img src="../img/mustang22.jpg" alt="Cavalo Mustang perfil">
+            </div>
+
+        </section>
+
+        <section class="detalhes">
+
+            <div class="informacao-carro">
+
+                <span class="ao-vivo">LEILÃO AO VIVO</span>
+
+                <h2>Cavalo Mustang Selvagem Americano – Linhagem Pura</h2>
+
+                <p>
+                    Cavalo Mustang (4 Anos / Pelagem Baia / Domado)
+                </p>
+
+                <div class="datas">
+                    <p>Início: 27/11/2026 às 14:00</p>
+                    <p>Término: 27/11/2026 às 19:00</p>
+                </div>
+
+            </div>
+
+            <div class="area-lance">
+
+                <div class="cronometro">
+
+                    <div>
+                        <h2 id="dias">00</h2>
+                        <span>Dias</span>
+                    </div>
+
+                    <div>
+                        <h2 id="horas">5</h2>
+                        <span>Horas</span>
+                    </div>
+
+                    <div>
+                        <h2 id="minutos">0</h2>
+                        <span>Min</span>
+                    </div>
+
+                    <div>
+                        <h2 id="segundos">1</h2>
+                        <span>Seg</span>
+                    </div>
+
+                </div>
+
+                <div class="valor-atual">
+                    <p>Maior Lance Atual</p>
+                    <h2 id="maior-lance">R$ 10.000,00</h2>
+                    <span>Maior lance registrado</span>
+                </div>
+
+                <label for="lance">Seu Lance:</label>
+
+                <input
+                    type="number"
+                    id="lance"
+                    placeholder="Digite o valor..."
+                >
+
+                <button id="enviar-lance" type="button">Enviar Lance</button>
+
+                <p id="mensagem-lance"></p>
+
+                <small>Lance mínimo: R$ 25.100,00</small>
+
+            </div>
+
+        </section>
+
+    </main> 
+
+    <section class="informacoes">
+
+        <div class="painel">
+
+            <h2>Informações do Leilão</h2>
+
+            <div class="linha">
+                <span>Categoria:</span>
+                <p>Animais</p>
+            </div>
+
+            <div class="linha">
+                <span>Raça:</span>
+                <p>Mustang</p>
+            </div>
+
+            <div class="linha">
+                <span>Condição:</span>
+                <p>Vacinado e Domado</p>
+            </div>
+
+        </div>
+
+        <div class="painel">
+
+            <h2>Descrição</h2>
+
+            <p class="descricao">
+                Exemplar impressionante da raça Mustang, conhecido por sua resistência, agilidade e porte atlético. Animal dócil, já adaptado à sela, ideal tanto para trabalho no campo quanto para lazer e cavalgadas. Acompanha documentação completa e histórico veterinário rigorosamente em dia.
+            </p>
+
+        </div>
+
+        <div class="painel">
+
+            <h2>Histórico de Lances</h2>
+
+            <div class="historico">
+                <strong>R$ 7.000,00</strong>
+                <span>27/11/2026 14:25</span>
+                <p>giovanne</p>
+            </div>
+
+            <div class="historico">
+                <strong>R$ 8.500,00</strong>
+                <span>27/11/2026 14:33</span>
+                <p>isabel123</p>
+            </div>
+
+            <div class="historico">
+                <strong>R$ 10.000,00</strong>
+                <span>27/11/2026 14:42</span>
+                <p>edmar</p>
+            </div>
+
+
+            <div id="historico-lances">
+
+              <!-- Seus registros de lances atuais ficam aqui -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="rodape">
+
+        <div>1. Faça seu cadastro gratuito</div>
+        <div>2. Escolha seu leilão</div>
+        <div>3. Dê seu lance online</div>
+        <div>4. Arremate o item!</div>
+
+        <h2>Leilões seguros, transparentes e 100% online!</h2>
+
+    </footer>
+    
+<div id="tela-vitoria" class="fundo-vitoria">
+
+    <div class="janela-vitoria">
+
+        <h1>PARABÉNS!</h1>
+
+        <h2>VOCÊ VENCEU O LEILÃO!</h2>
+
+        <p>
+            O Cavalo Mustang foi arrematado com sucesso!
+        </p>
+
+        <div class="detalhes-vitoria">
+
+            <span>ANIMAL</span>
+            <strong>Cavalo Mustang</strong>
+
+            <span>STATUS</span>
+            <strong>Leilão finalizado</strong>
+
+        </div>
+
+        <button id="ver-detalhes">
+            Ver detalhes do arremate
+        </button>
+
+        <button id="fechar-vitoria">
+            OK, fechar
+        </button>
+
+     </div>
+
+</div>
+
+    <!-- <script src="../js/leiloar.js"></script> -->
+
+</body>
+</html>

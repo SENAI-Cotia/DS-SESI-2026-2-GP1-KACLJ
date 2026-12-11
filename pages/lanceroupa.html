@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camisa de Messi - KACLJ Leilões</title>
+    <link rel="stylesheet" href="../styles/leiloar.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+
+        <div class="logo">
+            <img src="../img/LOGO (4).png" alt="KACLJ Leilões">
+        </div>  
+
+        <nav>
+            <a href="pagina-inicial.html">Início</a>
+            <a href="sobre_nos.html">Sobre Nós</a>
+           
+        </nav>
+
+        <a href="perfil.html" class="minha-conta">Minha Conta</a>
+
+    </header>
+
+    <main class="container">
+
+        <section class="galeria">
+
+            <div class="foto-principal">
+                <img src="../img/camisa-messi.png" alt="BMW 320i">
+            </div>
+
+            <div class="miniaturas">
+              
+                <img src="../img/messi-frente.webp" alt="BMW interna">
+               
+            </div>
+
+        </section>
+
+
+       
+        <section class="detalhes">
+
+            <div class="informacao-carro">
+
+                <span class="ao-vivo">LEILÃO AO VIVO</span>
+
+                <h2>Camisa  de Messi Copa 2022</h2>
+
+                <p>
+                Camisa da Argentina Messi Final da Copa do Mundo 2022
+                </p>
+
+                <div class="datas">
+                    <p> Início: 27/11/2026 às 14:00</p>
+                    <p> Término: 27/11/2026 às 17:00</p>
+                </div>
+
+            </div>
+
+
+            
+            <div class="area-lance">
+
+                <div class="cronometro">
+
+                    <div>
+                        <h2 id="dias">00</h2>
+                        <span>Dias</span>
+                    </div>
+
+                    <div>
+                        <h2 id="horas">02</h2>
+                        <span>Horas</span>
+                    </div>
+
+                    <div>
+                        <h2 id="minutos">15</h2>
+                        <span>Min</span>
+                    </div>
+
+                    <div>
+                        <h2 id="segundos">37</h2>
+                        <span>Seg</span>
+                    </div>
+
+                </div>
+
+                <div class="valor-atual">
+                    <p>Maior Lance Atual</p>
+                    <h2 id="maior-lance">R$ 52.000,00</h2>
+                    <span>Maior lance registrado</span>
+                </div>
+
+                <label for="lance">Seu Lance:</label>
+
+                <input
+                    type="number"
+                    id="lance"
+                    placeholder="Digite o valor..."
+                >
+
+                <button id="enviar-lance" type="button"> Enviar Lance</button>
+
+                <p id="mensagem-lance"></p>
+
+                <small>Lance mínimo: R$ 52.100,00</small>
+
+            </div>
+
+        </section>
+
+    </main> 
+
+
+
+    <section class="informacoes">
+
+        
+        <div class="painel">
+
+            <h2>Informações do Leilão</h2>
+
+            <div class="linha">
+                <span>Categoria:</span>
+                <p>Camiseta</p>
+            </div>
+
+            <div class="linha">
+                <span>Marca:</span>
+                <p>Adidas</p>
+            </div>
+
+            <div class="linha">
+                <span>Modelo:</span>
+                <p>Uniforme Home</p>
+            </div>
+
+            <div class="linha">
+                <span> Ano:</span>
+                <p>2022</p>
+            </div>
+
+            <div class="linha">
+                <span>Condição:</span>
+                <p>Impecável</p>
+            </div>
+
+        </div>
+
+
+        <div class="painel">
+
+            <h2> Descrição</h2>
+
+            <p class="descricao">
+               A história do futebol eternizada em uma peça única: camisa 10 da Argentina, preparada para jogo e autografada por Lionel Messi, celebrando a inesquecível final da Copa do Mundo FIFA 2022 contra a França, no Catar.
+
+Início: 27/11/202
+            </p>
+
+        </div>
+
+
+        <div class="painel">
+
+            <h2>Histórico de Lances</h2>
+
+            <div class="historico">
+                <strong>R$ 29.000;00</strong>
+                <span>27/11/2026 16:45</span>
+                <p>cr7123</p>
+            </div>
+
+            <div class="historico">
+                <strong>R$ 32.000,00</strong>
+                <span>27/11/2026 16:43</span>
+                <p>speed123</p>
+            </div>
+
+            <div class="historico">
+                <strong>R$ 50.000;00</strong>
+                <span>27/11/2026 16:42</span>
+                <p>JoaoSilva</p>
+            </div>
+
+            <div class="historico">
+                <strong>R$ 52.000,00</strong>
+                <span>27/11/2026 16:40</span>
+                <p>cr7123</p>
+            </div>
+
+            <div id="historico-lances">
+
+              <!-- Seus registros de lances atuais ficam aqui -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="rodape">
+
+        <div> 1. Faça seu cadastro gratuito</div>
+        <div> 2. Escolha seu leilão</div>
+        <div> 3. Dê seu lance online</div>
+        <div> 4. Arremate o item!</div>
+
+        <h2>Leilões seguros, transparentes e 100% online!</h2>
+
+    </footer>
+    
+<div id="tela-vitoria" class="fundo-vitoria">
+
+    <div class="janela-vitoria">
+
+        <h1> PARABÉNS!</h1>
+
+        <h2>VOCÊ VENCEU O LEILÃO!</h2>
+
+        <p>
+            O veículo BMW 320i foi arrematado com sucesso!
+        </p>
+
+        <div class="detalhes-vitoria">
+
+            <span>VEÍCULO</span>
+            <strong>BMW 320i 2.0 Turbo Flex</strong>
+
+            <span>STATUS</span>
+            <strong>Leilão finalizado</strong>
+
+      </div>
+
+            <button id="ver-detalhes">
+              Ver detalhes do arremate
+            </button>
+
+            <button id="fechar-vitoria">
+              OK, fechar
+            </button>
+
+     </div>
+
+</div>
+
+    <!-- <script src="../js/leiloar.js"></script> -->
+
+
+
+</body>
+</html>

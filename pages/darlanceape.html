@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apartamento - KACLJ Leilões</title>
+    <link rel="stylesheet" href="../styles/leiloar.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+
+        <div class="logo">
+            <img src="../img/LOGO (4).png" alt="KACLJ Leilões">
+        </div>  
+
+        <nav>
+            <a href="pagina-inicial.html">Início</a>
+            <a href="sobre_nos.html">Sobre Nós</a>
+           
+        </nav>
+
+        <a href="perfil.html" class="minha-conta">Minha Conta</a>
+
+    </header>
+
+    <main class="container">
+
+        <section class="galeria">
+
+            <div class="foto-principal">
+                <img src="../img/kauany.12.png" alt="Apartamento ">
+            </div>
+
+            <div class="miniaturas">
+                <img src="../img/apartamento.jpg" alt="Apartamento ">
+                <img src="../img/apartamento2.jpg" alt="apartamento">
+               <img src="../img/ape3.jpg" alt="adaptativo"
+            </div>
+
+        </section>
+
+
+       
+        <section class="detalhes">
+
+            <div class="informacao-carro">
+
+                <span class="ao-vivo">LEILÃO AO VIVO</span>
+
+                <h2> Apartamento de 85 m² no Tatuapé, São Paulo – SP </h2>
+
+                <p>
+               Apartamento 85 m² (2 Dorms / 1 Vaga)
+                </p>
+
+                <div class="datas">
+                    <p> Início: 27/11/2026 às 14:00</p>
+                    <p> Término: 27/11/2026 às 15:00</p>
+                </div>
+
+            </div>
+
+
+            
+            <div class="area-lance">
+
+                <div class="cronometro">
+
+                    <div>
+                        <h2 id="dias">00</h2>
+                        <span>Dias</span>
+                    </div>
+
+                    <div>
+                        <h2 id="horas">0</h2>
+                        <span>Horas</span>
+                    </div>
+
+                    <div>
+                        <h2 id="minutos">10</h2>
+                        <span>Min</span>
+                    </div>
+
+                    <div>
+                        <h2 id="segundos">17</h2>
+                        <span>Seg</span>
+                    </div>
+
+                </div>
+
+                <div class="valor-atual">
+                    <p>Maior Lance Atual</p>
+                    <h2 id="maior-lance">R$ 380.000,00</h2>
+                    <span>Maior lance registrado</span>
+                </div>
+
+                <label for="lance">Seu Lance:</label>
+
+                <input
+                    type="number"
+                    id="lance"
+                    placeholder="Digite o valor..."
+                >
+
+                <button id="enviar-lance" type="button"> Enviar Lance</button>
+
+                <p id="mensagem-lance"></p>
+
+                <small>Lance mínimo: R$ 380.100,00</small>
+
+            </div>
+
+        </section>
+
+    </main> 
+
+
+
+    <section class="informacoes">
+
+        
+        <div class="painel">
+
+            <h2>Informações do Leilão</h2>
+
+          <div class="linha">
+                <span>Categoria:</span>
+                <p>Imóveis</p>
+            </div>
+
+        
+
+            <div class="linha">
+                <span>Modelo:</span>
+                <p>Apartamento</p>
+            </div>
+
+
+            <div class="linha">
+                <span>Condição:</span>
+                <p>Mobiliado</p>
+            </div>
+
+
+        </div>
+
+
+        <div class="painel">
+
+            <h2> Descrição</h2>
+
+            <p class="descricao">
+            Descubra o equilíbrio perfeito entre sofisticação, conforto e funcionalidade neste apartamento de 85m² totalmente planejado, localizado em São Paulo. Com projeto de interiores contemporâneo e paleta de tons neutros e amadeirados, cada espaço foi pensado para valorizar a iluminação natural e proporcionar acolhimento no dia a dia.
+
+            </p>
+
+        </div>
+
+
+        <div class="painel">
+
+            <h2>Histórico de Lances</h2>
+
+            <div class="historico">
+                <strong>R$ 200.000.00</strong>
+                <span>27/11/2026 14:25</span>
+                <p>giovanne</p>
+            </div>
+
+            <div class="historico">
+                <strong>R$ 276.000,00</strong>
+                <span>27/11/2026 14:33</span>
+                <p>isabel123</p>
+            </div>
+
+            <div class="historico">
+                <strong>R$ 367.000;00</strong>
+                <span>27/11/2026 14:42</span>
+                <p>edmar</p>
+            </div>
+
+            <div class="historico">
+                <strong>R$ 380.000,00</strong>
+                <span>27/11/2026 14:50</span>
+                <p>luis oliveira</p>
+            </div>
+
+            <div id="historico-lances">
+
+              <!-- Seus registros de lances atuais ficam aqui -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="rodape">
+
+        <div> 1. Faça seu cadastro gratuito</div>
+        <div> 2. Escolha seu leilão</div>
+        <div> 3. Dê seu lance online</div>
+        <div> 4. Arremate o item!</div>
+
+        <h2>Leilões seguros, transparentes e 100% online!</h2>
+
+    </footer>
+    
+<div id="tela-vitoria" class="fundo-vitoria">
+
+    <div class="janela-vitoria">
+
+        <h1> PARABÉNS!</h1>
+
+        <h2>VOCÊ VENCEU O LEILÃO!</h2>
+
+        <p>
+            O veículo BMW 320i foi arrematado com sucesso!
+        </p>
+
+        <div class="detalhes-vitoria">
+
+            <span>Imóveis</span>
+            <strong>Apartamento</strong>
+
+            <span>STATUS</span>
+            <strong>Leilão em andamento</strong>
+
+      </div>
+
+            <button id="ver-detalhes">
+              Ver detalhes do arremate
+            </button>
+6
+            <button id="fechar-vitoria">
+              OK, fechar
+            </button>
+
+     </div>
+
+</div>
+
+    <!-- <script src="../js/leiloar.js"></script> -->
+
+
+
+</body>
+</html>
