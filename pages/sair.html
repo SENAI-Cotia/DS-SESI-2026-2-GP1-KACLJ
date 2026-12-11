@@ -46,20 +46,21 @@
       </div>
       <span class="situacao">CONTA ATIVA</span>
     </section>
+<section>
+    <h2>Sair da Conta</h2>
+    <p>Deseja encerrar sua sessão atual?</p>
 
-        <section>
-            <h2>Sair da Conta</h2>
-            <p>Deseja encerrar sua sessão atual?</p>
+    <button id="btnSair" type="button" onclick="document.getElementById('myDialog').showModal()">Sair da Conta</button>
+    <a href="perfil.html" class="btn-secundario">Cancelar</a>
 
-            <button id="btnSair">Sair da Conta</button>
-            <a href="perfil.html" class="btn-secundario">Cancelar</a>
+    <dialog id="myDialog">
+        <p>Tem certeza de que deseja sair da sua conta?</p>
+        <a href="../index.html" class="btn-primario">Sim, sair</a>
+        <button id="btnFecharDialog" type="button" onclick="document.getElementById('myDialog').close()">Não, cancelar</button>
+    </dialog>
+</section>
 
-            <dialog id="myDialog">
-                <p>Tem certeza de que deseja sair da sua conta?</p>
-                <a href="login.html" class="btn-primario">Sim, sair</a>
-                <button id="btnFecharDialog">Não, cancelar</button>
-            </dialog>
-        </section>
+
 
     </main>
 
